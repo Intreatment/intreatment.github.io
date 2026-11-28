@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
+<title>Почему ребенок не убирается</title>
+<meta name="description" content="Интерактивный конспект подкаста InTreatment: почему ребенок не убирается и как приучить его к порядку без крика и наказаний.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Почему ребенок не убирается и как приучить его к порядку - конспект подкаста InTreatment">
+<meta property="og:description" content="Главные мысли, вопросы к себе и практики для родителей, которые устали от споров об уборке">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#FFFFFF">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Layout: журнальная колонка внутри полос на всю ширину; белые и кремовые полосы чередуются,
+   пастельные карточки несут содержание, графитовый круг - единственный акцент (кнопка записи). */
+:root{
+  --bg:#FFFFFF;
+  --cream:#FAF9F7;
+  --ink:#1A1816;
+  --text:#2D2C2A;
+  --muted:#6E6963;
+  --line:#E4DFD7;
+  --mint:#E2E9E9;
+  --beige:#EFE9E3;
+  --lav:#E7E4EE;
+  --mint-deep:#C9D6D6;
+  --beige-deep:#E2D6C8;
+  --lav-deep:#D6D1E2;
+  --serif:"Playfair Display", Georgia, "Times New Roman", serif;
+  --sans:"Helvetica Neue", Helvetica, Arial, sans-serif;
+  --r:18px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{padding-block:72px}
+.band.cream{background:var(--cream)}
+.narrow{max-width:680px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);text-wrap:balance;margin:0}
+h1{font-size:clamp(42px,7.4vw,80px);line-height:1.03;letter-spacing:-.01em}
+h1 em{font-style:italic}
+h2{font-size:clamp(28px,4.2vw,40px);line-height:1.15}
+h3{font-size:22px;line-height:1.25;font-weight:500}
+p{margin:0}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:clamp(18px,2.2vw,20px);line-height:1.55;max-width:60ch}
+.sub{color:var(--muted);max-width:62ch}
+.stack{display:flex;flex-direction:column;gap:16px}
+.sechead{display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+
+/* hero */
+.hero{padding-block:56px 64px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:48px;align-items:center}
+.hero-text{display:flex;flex-direction:column;gap:24px;min-width:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--text);background:var(--bg)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 22px;font:500 15px/1 var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{opacity:.88}
+.venn{width:100%;max-width:300px;margin-inline:auto;display:flex;flex-direction:column;gap:14px}
+.circles{position:relative;width:100%;aspect-ratio:100/64}
+.venn .c{position:absolute;top:0;width:64%;aspect-ratio:1/1;border-radius:50%}
+.venn .c1{left:0;background:var(--mint)}
+.venn .c2{right:0;background:var(--lav);mix-blend-mode:multiply}
+.venn .mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--serif);font-size:clamp(18px,2.4vw,24px);color:var(--ink)}
+.vlabels{position:relative;height:1.5em;font-family:var(--serif);font-style:italic;font-size:clamp(17px,2.2vw,22px);color:var(--ink)}
+.vlabels span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.vlabels span:first-child{left:32%}
+.vlabels span:last-child{left:68%}
+
+/* sticky nav */
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;text-decoration:none;font-size:14px;color:var(--text);padding:7px 14px;border-radius:999px}
+.toc a:hover{background:var(--cream)}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.note{background:var(--beige);border-radius:var(--r);padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.note.plain{background:var(--bg);border:1px solid var(--line)}
+.note strong{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ink)}
+
+/* ideas */
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.idea{border-radius:var(--r);padding:24px 24px 20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.idea:nth-child(3n+1){background:var(--mint)}
+.idea:nth-child(3n+2){background:var(--beige)}
+.idea:nth-child(3n){background:var(--lav)}
+.idea-top{display:flex;gap:14px;align-items:flex-start}
+.num{flex:0 0 auto;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:16px;color:var(--ink)}
+.idea h3{flex:1;min-width:0}
+.gist{font-size:16px;color:var(--text)}
+.idea-body{display:flex;flex-direction:column;gap:12px;font-size:16px}
+.idea-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.chip{font-size:13px;color:var(--ink);background:rgba(255,255,255,.6);border-radius:999px;padding:5px 12px;font-variant-numeric:tabular-nums}
+.link-btn{background:none;border:0;padding:6px 2px;font:500 14px/1 var(--sans);color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.star{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.6);border:1px solid transparent;border-radius:999px;padding:6px 12px;font:14px/1 var(--sans);color:var(--ink);cursor:pointer}
+.star[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.star svg{width:15px;height:15px}
+
+/* questions */
+.qs{display:flex;flex-direction:column;gap:14px}
+.q{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px}
+.q .num{grid-row:span 3;width:44px;height:44px;border:0;font-size:20px;font-weight:500}
+.q:nth-child(3n+1) .num{background:var(--mint)}
+.q:nth-child(3n+2) .num{background:var(--beige-deep)}
+.q:nth-child(3n) .num{background:var(--lav-deep)}
+.q label{font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--ink)}
+.q .hint{font-size:15px;color:var(--muted)}
+textarea,input[type=text]{width:100%;font:16px/1.5 var(--sans);color:var(--text);background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;resize:vertical}
+textarea{min-height:64px;height:64px;max-height:60vh}
+textarea:focus,input[type=text]:focus{outline:2px solid var(--ink);outline-offset:1px;background:var(--bg)}
+.progress{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;max-width:240px;height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+
+/* values */
+.vlist{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;align-items:center;padding-block:14px;border-bottom:1px solid var(--line)}
+.vrow .vname{font-size:17px;color:var(--ink);min-width:0}
+.vrow .vname small{display:block;font-size:13px;color:var(--muted)}
+.seg{display:inline-grid;grid-template-columns:repeat(3,auto);gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:8px 14px;font:14px/1.2 var(--sans);color:var(--muted);cursor:pointer;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-checked="true"]{color:var(--ink);font-weight:500}
+.seg button.o-none[aria-checked="true"]{background:var(--line)}
+.seg button.o-fear[aria-checked="true"]{background:var(--beige-deep)}
+.seg button.o-want[aria-checked="true"]{background:var(--mint-deep)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.legend div{border-radius:14px;padding:16px 18px;font-size:15px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.legend b{font-family:var(--serif);font-weight:500;font-size:18px;color:var(--ink)}
+.legend .l-none{background:var(--bg);border:1px solid var(--line)}
+.legend .l-fear{background:var(--beige)}
+.legend .l-want{background:var(--mint)}
+.add{display:flex;gap:8px;margin-top:20px;max-width:520px}
+.add input{flex:1;min-width:0}
+.add .btn{padding:11px 18px}
+.vresult{margin-top:28px;display:flex;flex-direction:column;gap:16px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.col{border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.col.hold{background:var(--beige)}
+.col.want{background:var(--mint)}
+.col h3{font-size:20px}
+.col p{font-size:15px}
+.reflect{background:var(--lav);border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;gap:10px}
+.vcount{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:14px}
+
+/* stress */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.toggle{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:999px;padding:9px 16px;font:15px/1.2 var(--sans);cursor:pointer}
+.toggle[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.stress-msg{margin-top:22px;border-radius:var(--r);padding:22px 24px;background:var(--bg);border:1px solid var(--line)}
+.stress-msg.on{background:var(--lav);border-color:var(--lav)}
+
+/* exercises */
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ex{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ex.wide{grid-column:1/-1}
+.ex .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ex .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ex .field label{font-size:14px;font-weight:500;color:var(--ink)}
+.aside{background:var(--cream);border-radius:12px;padding:14px 16px;font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.steps .num{width:30px;height:30px;border:0;background:var(--lav);font-size:15px}
+.ex-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ex-icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
+.ex-icon svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ex-icon.i1{background:var(--mint)}.ex-icon.i2{background:var(--beige)}.ex-icon.i3{background:var(--lav)}.ex-icon.i4{background:var(--mint-deep)}
+.ex:hover .ex-icon svg{transform:rotate(-6deg)}
+.ex-icon svg{transition:transform .4s}
+.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:6px 12px;color:var(--ink)}
+.t-self{background:var(--cream);border:1px solid var(--line)}
+.t-pair{background:var(--lav)}
+.phrases{display:flex;flex-direction:column;gap:12px}
+.phr-title{font-family:var(--serif);font-weight:500;font-size:18px;color:var(--ink)}
+.phr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.phr{border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.phr b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.phr span{font-family:var(--serif);font-style:italic;font-size:17px;line-height:1.35;color:var(--ink)}
+.phr.p1{background:var(--beige)}.phr.p2{background:var(--mint)}.phr.p3{background:var(--lav)}
+
+/* quote */
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.quote blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(28px,4vw,42px);line-height:1.2;color:var(--ink)}
+.quote .src{margin-top:16px;font-size:14px;color:var(--muted);font-style:normal;font-family:var(--sans)}
+
+/* notes */
+.notes-box{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:24px;white-space:pre-wrap;font-size:15px;line-height:1.65;min-height:120px;overflow-wrap:anywhere}
+.notes-box.empty{color:var(--muted)}
+.status{font-size:14px;color:var(--muted);min-height:1.4em}
+.btn.warn{background:var(--bg);color:var(--ink)}
+.btn.warn.armed{background:#8A3B2E;border-color:#8A3B2E;color:#FFFFFF}
+#copyFallback{min-height:160px}
+
+/* cta */
+.cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
+.cta-text{display:flex;flex-direction:column;gap:16px;min-width:0}
+.round{width:150px;height:150px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;text-align:center;text-decoration:none;font-family:var(--serif);font-size:20px;box-shadow:0 18px 40px -16px rgba(26,24,22,.55);transition:transform .2s}
+.round:hover{transform:translateY(-2px)}
+.cta-list{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;font-size:17px}
+.cta-list li::marker{color:var(--muted)}
+.path{background:var(--beige);border-radius:var(--r);padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.path-title{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ink)}
+.path ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.small-links{display:flex;flex-wrap:wrap;gap:18px;font-size:15px}
+footer{padding-block:36px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+
+/* живые детали: выделения, дыхание кругов, росток, прогресс чтения */
+h2 em,h3 em{font-style:italic}
+mark{--hl:#E8D6C2;background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 42%;color:inherit;padding:0 .08em;border-radius:2px}
+.idea:nth-child(3n+1) mark{--hl:#B3C8C8}
+.idea:nth-child(3n+2) mark{--hl:#D8C4AD}
+.idea:nth-child(3n) mark{--hl:#C6BBDA}
+.note mark{--hl:#DCCAB6}
+.reflect mark,.stress-msg mark{--hl:#D0C8E0}
+.js mark{background-size:0% 42%;transition:background-size 1s cubic-bezier(.3,.7,.2,1) .15s}
+.js mark.on{background-size:100% 42%}
+.gist{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.4;color:var(--ink)}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.r1{animation-delay:.05s}.r2{animation-delay:.15s}.r3{animation-delay:.3s}.r4{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.breathe .c1{animation:inL 7s ease-in-out infinite alternate}
+.breathe .c2{animation:inR 7s ease-in-out infinite alternate}
+.breathe .mid{animation:midp 7s ease-in-out infinite alternate}
+@keyframes inL{from{transform:translateX(-7%)}to{transform:translateX(2%)}}
+@keyframes inR{from{transform:translateX(7%)}to{transform:translateX(-2%)}}
+@keyframes midp{from{opacity:.55;letter-spacing:.06em}to{opacity:1;letter-spacing:0}}
+.idea{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.js .idea{transform:translateY(14px)}
+.js .idea.on{transform:none}
+.idea:hover{box-shadow:0 14px 30px -18px rgba(26,24,22,.35)}
+.js .idea.on:hover{transform:translateY(-3px)}
+.readbar{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
+.readbar i{display:block;height:100%;width:0;background:var(--ink)}
+.quote{position:relative;isolation:isolate}
+.quote blockquote{position:relative}
+.quote blockquote::before{content:"«";display:block;font-size:2.4em;line-height:1;height:.82em;margin:0 0 0 -.04em;color:var(--mint-deep)}
+.sprout path{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.sprout .leaf{fill:var(--mint)}
+.js .sprout path{stroke-dashoffset:1}
+.js .sprout .leaf{fill-opacity:0}
+.js .sprout.on .ground{animation:draw .8s ease forwards}
+.js .sprout.on .seed{animation:draw .6s ease .5s forwards}
+.js .sprout.on .stem{animation:draw .9s ease 1s forwards}
+.js .sprout.on .leaf{animation:draw .8s ease 1.7s forwards,leaf .8s ease 2.3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes leaf{to{fill-opacity:1}}
+.round{position:relative}
+.round::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--ink);animation:ring 3.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.5}80%,100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .js mark{background-size:100% 42%}
+  .js .idea{transform:none}
+  .js .sprout path{stroke-dashoffset:0}
+  .js .sprout .leaf{fill-opacity:1}
+  .round::after{display:none}
+}
+
+@media (max-width:820px){
+  .hero-grid,.intro-grid,.quote,.cta{grid-template-columns:minmax(0,1fr)}
+  .venn{max-width:230px}
+  .ideas,.cols,.ex-grid,.ex .row,.legend,.phr-grid{grid-template-columns:minmax(0,1fr)}
+  .vrow{grid-template-columns:minmax(0,1fr)}
+  .seg{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+  .seg button{padding:9px 6px;white-space:normal}
+  .band{padding-block:52px}
+  .cta .round{width:132px;height:132px}
+}
+</style>
+<style>
+/* hero: два круга - бардак и чувства - медленно расходятся */
+.duo{width:100%;max-width:310px;margin-inline:auto;display:flex;flex-direction:column;gap:14px}
+.pair{position:relative;width:100%;aspect-ratio:100/62}
+.d{position:absolute;top:0;width:62%;aspect-ratio:1/1;border-radius:50%;display:flex;align-items:center;font-family:var(--serif);font-style:italic;font-size:clamp(17px,2.2vw,21px);color:var(--ink)}
+.d i{font-style:italic}
+.d1{left:0;background:var(--beige);justify-content:flex-start;padding-left:16%}
+.d2{right:0;background:var(--lav);mix-blend-mode:multiply;justify-content:flex-end;padding-right:12%;text-align:right;line-height:1.15}
+.d2 i{max-width:5.2em}
+.duo-cap{text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.js .d1{animation:apartL 8s ease-in-out infinite alternate}
+.js .d2{animation:apartR 8s ease-in-out infinite alternate}
+@keyframes apartL{from{transform:translateX(14%)}to{transform:translateX(-4%)}}
+@keyframes apartR{from{transform:translateX(-14%)}to{transform:translateX(4%)}}
+
+/* факт и чувства */
+.fx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.fx-col{border-radius:var(--r);padding:22px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.f-fact{background:var(--beige)}
+.f-feel{background:var(--lav)}
+.fx-col h3{font-size:20px}
+.fx-col ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink)}
+.fx-do{font-size:14px;color:var(--muted)}
+#fxMsg{display:flex;flex-direction:column;gap:10px}
+#fxMsg .fx-end{font-weight:500;color:var(--ink)}
+.toggle{transition:background .2s,color .2s}
+
+/* ступеньки навыка */
+.stairs{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:start}
+.stairs li{background:var(--cream);border-radius:14px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;min-width:0;margin-top:calc((6 - var(--i)) * 20px);min-height:170px;border-top:3px solid var(--mint-deep)}
+.stairs li:nth-child(3n+2){border-top-color:var(--beige-deep)}
+.stairs li:nth-child(3n){border-top-color:var(--lav-deep)}
+.stairs .num{width:28px;height:28px;font-size:14px;border:0;background:var(--bg)}
+.stairs b{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.25;color:var(--ink)}
+.stairs .st-t{font-size:14px;line-height:1.45}
+.js .stairs li{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i) * .12s)}
+.js .stairs.on li{opacity:1;transform:none}
+
+/* таймер */
+.timer{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.ring{position:relative;width:132px;height:132px;flex:0 0 auto}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8}
+.ring .track{stroke:var(--lav)}
+.ring .prog{stroke:var(--ink);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .25s linear}
+.ttime{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:30px;color:var(--ink);font-variant-numeric:tabular-nums}
+.tctl{display:flex;flex-direction:column;gap:12px;min-width:0}
+.tlen,.tbtns{display:flex;flex-wrap:wrap;gap:8px}
+.tlen .toggle{padding:7px 14px;font-size:14px}
+.tbtns .btn{padding:11px 18px}
+
+/* рисунок в цитате */
+.sketch path,.sketch circle{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.sketch .win{fill:var(--lav)}
+.sketch .sun{fill:var(--beige)}
+.js .sketch path,.js .sketch circle{stroke-dashoffset:1}
+.js .sketch .win,.js .sketch .sun{fill-opacity:0}
+.js .sketch.on .ln{animation:draw 1s ease forwards}
+.js .sketch.on .ln:nth-child(2){animation-delay:.5s}
+.js .sketch.on .ln:nth-child(3){animation:draw .6s ease .9s forwards,leaf .6s ease 1.4s forwards}
+.js .sketch.on .ln:nth-child(4){animation:draw .8s ease 1.2s forwards,leaf .6s ease 1.9s forwards}
+.js .sketch.on .ln:nth-child(5){animation-delay:1.7s}
+.js .sketch.on .ln:nth-child(6){animation-delay:2s}
+
+@media (prefers-reduced-motion:reduce){
+  .js .stairs li{opacity:1;transform:none}
+  .js .sketch path,.js .sketch circle{stroke-dashoffset:0}
+  .js .sketch .win,.js .sketch .sun{fill-opacity:1}
+}
+@media (max-width:820px){
+  .duo{max-width:240px}
+  .fx{grid-template-columns:minmax(0,1fr)}
+  .stairs{grid-template-columns:minmax(0,1fr);gap:8px}
+  .stairs li{min-height:0;margin-top:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin-left:calc(var(--i) * 10px);border-top:0;border-left:3px solid var(--mint-deep)}
+  .stairs li:nth-child(3n+2){border-left-color:var(--beige-deep)}
+  .stairs li:nth-child(3n){border-left-color:var(--lav-deep)}
+  .stairs .num{grid-row:span 2}
+}
+
+.idea:last-child:nth-child(odd){grid-column:1/-1}
+
+/* hero: живая детская */
+.hero-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px}
+.hero h1{font-size:clamp(40px,6.2vw,72px)}
+.room{margin:0;display:flex;flex-direction:column;gap:14px;min-width:0}
+.room svg{width:100%;height:auto;display:block;overflow:visible}
+.room .floor{fill:var(--cream);stroke:var(--line);stroke-width:1.2}
+.room .rug{fill:var(--mint);opacity:.75}
+.room .it{transform-box:fill-box;transform-origin:center;transition:transform .9s cubic-bezier(.45,0,.2,1.25),opacity .5s;cursor:default}
+.room .it path,.room .it rect,.room .it circle{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.room .it .b{fill:var(--beige)} .room .it .m{fill:var(--mint-deep)} .room .it .l{fill:var(--lav)} .room .it .w{fill:#fff}
+.room .it .ld{fill:var(--lav-deep)} .room .it .bd{fill:var(--beige-deep)}
+.room .it text{font-family:var(--serif);font-size:24px;fill:var(--ink)}
+.room .crate-back{fill:var(--beige-deep);stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round}
+.room .crate-front path{fill:var(--beige);stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round}
+.room .crate-front .slat{fill:none;stroke-width:1}
+.room .crate-front text{font-family:var(--serif);font-style:italic;font-size:19px;fill:var(--ink)}
+.room figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding-left:6px}
+.room figcaption span{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink);min-height:1.4em}
+.btn:disabled{opacity:.45;cursor:default}
+
+/* факт и чувства: круги расходятся */
+.split{--sep:0;position:relative;display:flex;justify-content:center;margin:34px 0 8px}
+.sc{flex:0 0 auto;width:290px;height:290px;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:40px 44px;transition:transform .8s cubic-bezier(.45,0,.2,1.2)}
+.sc b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--ink)}
+.sc span{font-size:15px;line-height:1.45}
+.sc small{font-size:12.5px;color:var(--muted);line-height:1.35}
+.s-fact{background:var(--beige);transform:translateX(calc(24% - var(--sep) * 26%))}
+.s-feel{background:var(--lav);mix-blend-mode:multiply;transform:translateX(calc(-24% + var(--sep) * 26%))}
+.sc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.3;color:var(--ink)}
+.sc li.ph,.sc li.more{color:var(--muted);font-size:14px}
+@media (max-width:600px){
+  .split{flex-direction:column;align-items:center}
+  .sc{width:250px;height:250px;padding:34px 36px}
+  .s-fact{transform:translateY(calc(16% - var(--sep) * 18%))}
+  .s-feel{transform:translateY(calc(-16% + var(--sep) * 18%))}
+}
+@media (max-width:820px){ .room{max-width:520px;margin-inline:auto;width:100%} }
+.room figcaption span{flex:1 1 220px;min-height:2.8em;display:flex;align-items:center}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+  .room figcaption{padding-left:0}
+}
+
+/* правки: карточки раскрываются независимо, текст в кругах не наезжает, понятная кнопка записи */
+.ideas{align-items:start}
+.s-fact{padding-right:84px;padding-left:36px}
+.s-feel{padding-left:84px;padding-right:36px}
+.s-fact{transform:translateX(calc(14% - var(--sep) * 18%))}
+.s-feel{transform:translateX(calc(-14% + var(--sep) * 18%))}
+.cta{grid-template-columns:minmax(0,1fr)}
+.cta-text{max-width:760px}
+.path .go-bot{align-self:flex-start;margin-top:4px;padding:15px 26px;font-size:16px}
+@media (max-width:600px){
+  .s-fact,.s-feel{padding:34px 34px}
+  .s-fact{padding-bottom:64px;transform:translateY(calc(10% - var(--sep) * 12%))}
+  .s-feel{padding-top:64px;transform:translateY(calc(-10% + var(--sep) * 12%))}
+}
+
+/* круги: короткое содержимое, которое всегда помещается */
+.sc .cnt{font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--ink)}
+.sc .grp{font-size:14px;line-height:1.4;max-width:15em}
+.sc{overflow:hidden}
+/* светлая тема при любых настройках и без сдвигов вбок */
+:root{color-scheme:only light}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+body{background:#FFFFFF;color:#2D2C2A}
+button,input,textarea{color-scheme:only light}
+.toggle,.seg button,.star,.link-btn{-webkit-tap-highlight-color:transparent}
+@media (max-width:600px){
+  .sc{width:min(250px,78vw);height:min(250px,78vw)}
+  .sc .cnt{font-size:26px}
+}
+</style>
+<style>html{color-scheme:light}</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js");</script>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow rise r1">Подкаст InTreatment · интерактивный конспект</p>
+      <h1 class="rise r2">Почему ребенок <em>не убирается</em> и как приучить его к порядку</h1>
+      <p class="lead rise r3">Ребенок обещает убраться и не убирается, а разговор об уборке снова заканчивается ссорой. Главные мысли из разговора с психологом InTreatment Еленой: почему так происходит, как приучать к порядку по шагам и что делать с раздражением, которое поднимается при виде беспорядка. А еще вопросы к себе и практики, которые можно начать уже на этой неделе.</p>
+      <div class="facts rise r4" aria-label="Что внутри">
+        <span class="fact">9 главных мыслей</span>
+        <span class="fact">6 вопросов к себе</span>
+        <span class="fact">4 практики</span>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#mysli">Начать с главных мыслей</a>
+        <a class="btn ghost" id="listenVk" href="#" target="_blank" rel="noopener" hidden>▶ Слушать во ВКонтакте</a>
+        <a class="btn ghost" id="listenTg" href="#" target="_blank" rel="noopener" hidden>▶ Слушать в Telegram</a>
+      </div>
+    </div>
+    <figure class="room">
+      <svg viewBox="0 0 640 460" role="img" aria-labelledby="roomTitle">
+        <title id="roomTitle">Детская: на полу разбросаны носки, кубик, мяч, мелки, машинка, книжка и рисунок. Рядом стоит ящик для игрушек</title>
+        <rect class="floor" x="8" y="30" width="624" height="420" rx="30"/>
+        <ellipse class="rug" cx="285" cy="240" rx="225" ry="130"/>
+        <path class="crate-back" d="M440 300 L458 280 H628 L610 300 Z"/>
+        <g id="items">
+          <g class="it" data-k="paper"><rect class="w" x="-34" y="-26" width="68" height="52" rx="4"/><circle class="b" cx="-14" cy="-8" r="8"/><path d="M-27 15 c10 -7 20 6 30 0 s17 -6 23 0"/><path d="M9 7 l10 -12 l10 12"/></g>
+          <g class="it" data-k="sock"><path class="b" d="M-12 -34 h22 v30 c0 10 4 14 18 18 c12 4 12 22 -2 22 c-14 0 -26 -6 -34 -14 c-6 -6 -4 -14 -4 -24 z"/><path d="M-12 -24 h22"/></g>
+          <g class="it" data-k="block"><rect class="m" x="-24" y="-24" width="48" height="48" rx="7"/><text x="0" y="10" text-anchor="middle">А</text></g>
+          <g class="it" data-k="ball"><circle class="l" r="26"/><path d="M-26 0 C-10 -12 10 12 26 0"/><path d="M0 -26 C-10 -8 -10 8 0 26"/></g>
+          <g class="it" data-k="crayon"><rect class="b" x="-40" y="-8" width="68" height="16" rx="3"/><path class="ld" d="M28 -8 L44 0 L28 8 Z"/><path d="M-30 -8 v16 M16 -8 v16"/></g>
+          <g class="it" data-k="car"><path class="m" d="M-40 8 v-12 c0 -6 4 -8 10 -8 h10 l10 -12 h24 l10 12 h8 c6 0 8 4 8 8 v12 z"/><circle class="w" cx="-24" cy="9" r="8"/><circle class="w" cx="22" cy="9" r="8"/></g>
+          <g class="it" data-k="book"><rect class="l" x="-30" y="-22" width="60" height="44" rx="4"/><path d="M0 -22 v44 M-22 -10 h14 M-22 -2 h14 M8 -10 h14 M8 -2 h14"/></g>
+          <g class="it" data-k="apple"><path class="b" d="M-8 -22 c-10 4 -10 14 -4 20 c-6 6 -6 16 4 20 h16 c10 -4 10 -14 4 -20 c6 -6 6 -16 -4 -20 z"/><path d="M0 -22 v-9"/></g>
+          <g class="it" data-k="sock2"><path class="l" d="M-12 -34 h22 v30 c0 10 4 14 18 18 c12 4 12 22 -2 22 c-14 0 -26 -6 -34 -14 c-6 -6 -4 -14 -4 -24 z"/><path d="M-12 -24 h22"/></g>
+          <g class="it" data-k="star"><path class="bd" d="M0 -18 L5 -6 L18 -6 L8 2 L12 15 L0 7 L-12 15 L-8 2 L-18 -6 L-5 -6 Z"/></g>
+        </g>
+        <g class="crate-front"><path d="M440 300 H610 V436 H440 Z"/><path class="slat" d="M440 345 H610 M440 391 H610"/><text x="525" y="374" text-anchor="middle">игрушки</text></g>
+      </svg>
+      <figcaption>
+        <button class="btn" type="button" id="tidyBtn">Навести порядок</button>
+        <span id="roomCap" aria-live="polite">Обычный вечер в детской</span>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Разделы конспекта">
+  <div class="readbar" aria-hidden="true"><i id="readbar"></i></div>
+  <div class="wrap">
+    <a href="#mysli">Главные мысли</a>
+    <a href="#voprosy">Вопросы к себе</a>
+    <a href="#fakt">Факт и чувства</a>
+    <a href="#karta">Карта порядка</a>
+    <a href="#praktiki">Практики</a>
+    <a href="#zapisi">Ваши записи</a>
+    <a href="#zapis">Записаться</a>
+  </div>
+</nav>
+
+<main>
+  <section class="band">
+    <div class="wrap intro-grid">
+      <div class="note">
+        <strong>Как пользоваться конспектом</strong>
+        <p>Читайте мысли, отмечайте звездочкой то, что откликнулось, и отвечайте на вопросы прямо на странице. Все, что вы напишете, соберется в разделе «Ваши записи». <mark>Записи хранятся только в вашем браузере</mark>, их никто не увидит.</p>
+      </div>
+      <div class="note plain">
+        <strong>Прежде чем начать</strong>
+        <p>Беспорядок в детской чаще всего говорит о возрасте, и <mark>навык убираться складывается годами</mark>. Если ребенок очень тяжело переносит любой беспорядок или раздражение на него не отпускает даже в спокойные дни, стоит поговорить с психологом.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cream" id="mysli">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="eyebrow">Главные мысли выпуска</p>
+        <h2>Девять главных мыслей о том, почему ребенок не убирается и как приучить его к <em>порядку</em></h2>
+        <p class="sub">Мысли идут в том порядке, в каком звучат в подкасте. Раскройте карточку, чтобы прочитать подробнее, и отметьте звездочкой то, к чему захочется вернуться.</p>
+      </div>
+      <div class="ideas" id="ideas"></div>
+    </div>
+  </section>
+
+  <section class="band" id="voprosy">
+    <div class="wrap narrow">
+      <div class="sechead">
+        <p class="eyebrow">Работа с собой</p>
+        <h2>Шесть вопросов к себе, прежде чем снова просить ребенка <em>убраться</em></h2>
+        <p class="sub">Отвечайте в любом порядке и столько, сколько хочется. Можно вернуться к вопросам через пару недель и посмотреть, что изменилось.</p>
+        <div class="progress"><span id="qCount">Отвечено: 0 из 6</span><span class="bar"><i id="qBar"></i></span></div>
+      </div>
+      <div class="qs" id="qs"></div>
+    </div>
+  </section>
+
+  <section class="band cream" id="fakt">
+    <div class="wrap narrow">
+      <div class="sechead">
+        <p class="eyebrow">Упражнение на различение</p>
+        <h2>Что вы чувствуете, когда видите беспорядок в <em>детской</em></h2>
+        <p class="sub">Вспомните последний вечер, когда беспорядок вывел вас из себя. <mark>Какие мысли пришли первыми?</mark> Отметьте все, что похоже на правду. Ниже вы увидите, как факт и чувства расходятся в разные стороны.</p>
+      </div>
+      <div class="chips" id="feel"></div>
+      <div class="split" id="split" aria-live="polite">
+        <div class="sc s-fact"><b>Факт</b><span>В комнате беспорядок. Ребенок пока не умеет убирать за собой.</span><small>Этому можно учить</small></div>
+        <div class="sc s-feel"><b>Что я в нем вижу</b><span class="cnt" id="fxCnt">Пока ничего</span><span class="grp" id="fxGrp">отметьте мысли выше</span><small>Об этом стоит позаботиться отдельно</small></div>
+      </div>
+      <div class="stress-msg" id="fxMsg" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="band" id="karta">
+    <div class="wrap narrow">
+      <div class="sechead">
+        <p class="eyebrow">Карта порядка</p>
+        <h2>Где действуют правила дома, а где начинается <em>зона ребенка</em></h2>
+        <p class="sub">Чисто так, как хочет родитель, в доме с ребенком не будет. Зато можно договориться о приемлемом беспорядке. Пройдите по списку и решите, что для вас <mark>действительно нужно</mark>, а что можно оставить ребенку.</p>
+      </div>
+      <div class="legend">
+        <div class="l-fear"><b>Правило дома</b><span>Это нужно для жизни, безопасности или уборки всей семьи.</span></div>
+        <div class="l-want"><b>Зона ребенка</b><span>Здесь он устраивает свой порядок, и я в него не вмешиваюсь.</span></div>
+        <div class="l-none"><b>Пока не знаю</b><span>Хочется подумать или обсудить на семейном совете.</span></div>
+      </div>
+      <div class="vlist" id="vlist"></div>
+      <p class="vcount" id="vcount"></p>
+      <form class="add" id="addForm">
+        <label for="addInput" hidden>Свой пункт</label>
+        <input type="text" id="addInput" placeholder="Свой пункт, например: «конструктор на ковре в гостиной»" maxlength="80">
+        <button class="btn" type="submit">Добавить</button>
+      </form>
+      <div class="vresult" id="vresult" hidden>
+        <div class="cols">
+          <div class="col hold"><h3>Правила дома</h3><p id="resRule"></p></div>
+          <div class="col want"><h3>Зона ребенка</h3><p id="resKid"></p></div>
+        </div>
+        <div class="reflect"><p id="resText"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cream" id="praktiki">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="eyebrow">Практика</p>
+        <h2>Как приучать ребенка к порядку <em>без крика</em> и наказаний</h2>
+        <p class="sub">Первое время рядом придется побыть. Задача родителя на этом этапе - сделать уборку предсказуемой и посильной, а ответственность передавать постепенно.</p>
+      </div>
+      <div class="ex-grid">
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i1" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M4 24h6v-5h6v-5h6V8h2"/><path d="M20 5l4 3-4 3"/></svg></span><span class="tag t-self">Как растет навык</span></div>
+          <h3>Как навык убираться складывается <em>шаг за шагом</em></h3>
+          <p>У каждого ребенка свой темп, поэтому возраст здесь не главное. Главное - идти по шагам и не перепрыгивать через ступеньку, на которую он еще не встал.</p>
+          <ol class="stairs" id="stairs"></ol>
+        </article>
+        <article class="ex">
+          <div class="ex-head"><span class="ex-icon i2" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M6 24V8a3 3 0 0 1 3-3h1M10 5v6M6 24h16M14 24v-6h8v6M14 18l4-4 4 4"/></svg></span><span class="tag t-self">Одна задача</span></div>
+          <h3>Одна понятная задача: «Сегодня я мою полы»</h3>
+          <p>С утра предупредите ребенка: сегодня вы моете полы или запускаете робот-пылесос, значит, с пола нужно убрать все, что ему дорого. Попросите сказать, когда можно начинать. Первые разы убирайте вместе и спрашивайте: «Чем тебе помочь?»</p>
+          <p class="aside">Пару раз пылесос может съесть бусину или нужную картинку. Достаньте ее вместе и обойдитесь без наказания: урок запомнится и так.</p>
+        </article>
+        <article class="ex">
+          <div class="ex-head"><span class="ex-icon i3" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M11 20V6l11-2v14"/><circle cx="8" cy="20" r="3"/><circle cx="19" cy="18" r="3"/></svg></span><span class="tag t-self">Игра</span></div>
+          <h3>Уборка на пятнадцать минут под <em>музыку</em></h3>
+          <p>Уборку легче начать, когда у нее есть конец. Включите любимую музыку ребенка и запустите таймер. Можно убираться вместе или прийти, если позовут на помощь.</p>
+          <div class="timer">
+            <div class="ring" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle class="prog" id="tProg" cx="60" cy="60" r="52" pathLength="1"/></svg>
+              <span class="ttime" id="tTime">15:00</span>
+            </div>
+            <div class="tctl">
+              <div class="tlen" role="radiogroup" aria-label="Длительность" id="tLen"></div>
+              <div class="tbtns">
+                <button class="btn" type="button" id="tStart">Старт</button>
+                <button class="btn ghost" type="button" id="tReset">Сбросить</button>
+              </div>
+            </div>
+          </div>
+          <p class="status" id="tMsg" aria-live="polite"></p>
+        </article>
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i4" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><circle cx="9" cy="9" r="3"/><circle cx="19" cy="9" r="3"/><path d="M3.5 21c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6M13.5 21c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/></svg></span><span class="tag t-pair">Вместе с ребенком</span></div>
+          <h3>Семейный совет о правилах дома</h3>
+          <p>Собрать семейный совет можно с ребенком любого возраста. О правилах договариваются вместе, и тогда у ребенка тоже есть голос.</p>
+          <ol class="steps" id="councilSteps"></ol>
+          <div class="row">
+            <div class="field"><label for="ex-rule">Правило, о котором мы договорились</label><textarea id="ex-rule" data-ex="rule" placeholder="Например: по воскресеньям ты разбираешь свой стол"></textarea></div>
+            <div class="field"><label for="ex-remind">Как я буду напоминать</label><textarea id="ex-remind" data-ex="remind" placeholder="Например: в воскресенье после обеда включаю музыку и говорю, что пора"></textarea></div>
+          </div>
+          <div class="field"><label for="ex-help">Чем я могу помочь</label><textarea id="ex-help" data-ex="help" placeholder="Купить коробки, разобрать завал вместе в первый раз, быть рядом"></textarea></div>
+          <p class="aside">Красивый чек-лист на десять пунктов легко отбивает желание начинать: у ребенка разбегаются глаза. Обычно лучше работает одна простая договоренность, которую он точно может выполнить. И будьте готовы, что первое время напоминать о ней придется вам.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap quote">
+      <div>
+        <blockquote>Бардак закончится вместе с детством</blockquote>
+        <p class="src">Психолог Елена, подкаст InTreatment</p>
+      </div>
+      <div class="stack">
+        <svg class="sketch" viewBox="0 0 140 110" width="126" height="99" aria-hidden="true">
+          <path class="ln" pathLength="1" d="M18 96 V54 L50 30 L82 54 V96 Z"/>
+          <path class="ln" pathLength="1" d="M42 96 V74 H58 V96"/>
+          <path class="ln win" pathLength="1" d="M58 54 H70 V64 H58 Z"/>
+          <circle class="ln sun" pathLength="1" cx="112" cy="26" r="11"/>
+          <path class="ln" pathLength="1" d="M112 8 V4 M126 13 L129 10 M131 26 H135 M98 13 L95 10"/>
+          <path class="ln" pathLength="1" d="M6 100 C30 104 60 96 88 101 S124 99 134 102"/>
+        </svg>
+        <h3>Дом без беспорядка и дом, где есть <em>детство</em></h3>
+        <p>Однажды психолог Елена зашла в гости к соседке и ахнула: ни пылинки, свечи, картины, сувениры, и дышится легко. Потом она поняла, что в этом доме нет детей. Вернувшись к себе, к рисункам на стенах, рюкзаку в коридоре и носкам на диване, она почувствовала, как по груди разливается тепло. Беспорядок в доме - это <mark>присутствие детства</mark>. Когда помнишь об этом, носки на полу задевают гораздо меньше.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cream" id="zapisi">
+    <div class="wrap narrow">
+      <div class="sechead">
+        <p class="eyebrow">Только для вас</p>
+        <h2>Ваши <em>записи</em></h2>
+        <p class="sub">Здесь собирается все, что вы отметили и написали на этой странице. Записи хранятся только в этом браузере, поэтому, чтобы сохранить их надолго, скопируйте их в заметки.</p>
+      </div>
+      <div class="notes-box empty" id="notes">Пока здесь пусто. Отметьте мысль звездочкой или ответьте на любой вопрос, и запись появится здесь.</div>
+      <div class="actions" style="margin-top:18px">
+        <button class="btn" type="button" id="copyBtn">Скопировать записи</button>
+        <button class="btn warn" type="button" id="clearBtn">Очистить все</button>
+      </div>
+      <p class="status" id="status" aria-live="polite"></p>
+      <textarea id="copyFallback" readonly hidden aria-label="Текст записей для копирования"></textarea>
+    </div>
+  </section>
+
+  <section class="band" id="zapis">
+    <div class="wrap cta">
+      <div class="cta-text">
+        <p class="eyebrow">Психологический центр InTreatment</p>
+        <h2>Запись на <em>консультацию</em></h2>
+        <p class="lead">Если из-за бытовых вопросов вы снова и снова ссоритесь с ребенком, срываетесь на крик и потом мучаетесь виной, если раздражение не отпускает или с подростком стало трудно договориться, обратитесь к психологам InTreatment. Они помогут понять, что стоит за вашим раздражением, найти правила, которые подойдут именно вашей семье, и <mark>вернуть в отношения с ребенком больше тепла</mark>.</p>
+        <div class="path">
+          <p class="path-title">Как записаться на консультацию</p>
+          <ol>
+            <li>Зайдите в <a href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener">бот InTreatment</a>.</li>
+            <li>Нажмите «Трудности в отношениях», затем «Отношения с детьми».</li>
+            <li>Выберите «Сложности с ребенком» или «Сложности с подростком» и найдите ситуацию, похожую на вашу.</li>
+          </ol>
+          <p>Можно и сразу написать в чат, что вы хотите записаться к психологу. Дежурный психолог поможет вам с записью.</p>
+          <a class="btn go-bot" href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener">Записаться к психологу в боте</a>
+        </div>
+        <div class="small-links">
+          <a href="https://t.me/voprosy" target="_blank" rel="noopener">Задать вопрос анонимно</a>
+          <a href="https://intreatment.online" target="_blank" rel="noopener">Сайт центра</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Конспект подкаста психологического центра InTreatment</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Ссылки на выпуск. Вставьте адрес поста, и на первом экране появится кнопка.
+  var VK_URL = "";
+  var TG_URL = "";
+
+  var KEY = "intreatment-konspekt-bardak-v1";
+  var TITLE = "Детский бардак. Мои записи";
+
+  var IDEAS = [
+    {t:"Для ребенка бардака часто просто не существует",
+     g:"Его чаще тревожит мама, которая опять сердится.",
+     b:["Родителю в детской грязно и тесно. Для ребенка тот же беспорядок может быть <mark>творческим хаосом</mark>, в котором он прекрасно находит свои вещи.",
+        "Вспомните, чем живет ребенок: он играет, отдыхает, рисует, узнает мир и дружит. Поддержание порядка в этот список почти не входит, поэтому на вопрос, почему он не убирается, многие дети честно отвечают: <mark>не хочется</mark>."]},
+    {t:"«Иди уберись в комнате»: почему эта просьба не срабатывает",
+     g:"Ребенку нужна понятная задача, которая ему по силам.",
+     b:["Часто уборка начинается с фразы, брошенной из кухни на ходу. Ребенок машинально отвечает «да-да» и ничего не делает: <mark>ему правда непонятно, что от него хотят</mark>. С чего начать? Что значит «убрано»?",
+        "Даже конкретная задача, например разобрать стол, может оказаться не по силам. Без навыка ребенок перекладывает вещи с места на место и откладывает уборку. Помогают <mark>одна посильная задача, ограниченное время и понятная система</mark>."]},
+    {t:"«Тебе уже десять лет!»: навык убираться складывается по шагам",
+     g:"Сначала родитель убирает вместе с ребенком, потом постепенно отдает ему ответственность.",
+     b:["Порядок не появляется сам собой в каком-то возрасте. Стоит честно спросить себя: <mark>а в пять лет ребенка этому учили?</mark> И ждем ли мы от него чистоты по своим, взрослым меркам?",
+        "Навык начинается с первых игр. В педагогике Монтессори есть простое правило: прежде чем взять новую игрушку, положи на место предыдущую. Двухлетнему малышу мама показывает это сама: мы поиграли в кубики, давай их сложим, теперь берем книжку. Терпения на это нужно много, ведь <mark>сделать самому всегда быстрее</mark>."]},
+    {t:"Ребенок убирается так, как убираются у него дома",
+     g:"Прежде чем требовать, полезно посмотреть на себя.",
+     b:["Если взрослые в семье устраивают генеральную уборку по субботам, а от ребенка ждут порядка каждый день, у него вряд ли получится. Многие и сами убираются стихийно: копят, а потом разбирают все разом. <mark>Жить это обычно не мешает</mark>, просто передать ребенку навык, которого нет у тебя, трудно.",
+        "Фраза «неужели так тяжело положить на место?» обычно вырывается, когда мы уже кипим. В спокойную минуту стоит спросить себя: <mark>а мы сами так делаем?</mark>",
+        "Отсюда же берется представление, что у девочек должно быть чище. Разницы в способностях к уборке у мальчиков и девочек нет. Зато девочкам чаще дают задания по дому и чаще говорят: «Ты же девочка, должна быть аккуратной»."]},
+    {t:"Зачем вообще убираются взрослые и почему у ребенка этих причин пока нет",
+     g:"Причины, по которым убираемся мы, у ребенка пока не сложились.",
+     b:["Взрослые наводят порядок по трем причинам. Беспорядок начинает мешать, и становится неприятно. Хочется, чтобы стало лучше и красивее. Или уборка давно стала <mark>привычкой</mark>, о которой мы даже не думаем. Привычка складывается дольше всего.",
+        "Ребенок чаще убирается, когда его отругали. На вопрос «правда же приятно, когда чисто?» он согласится, но этого приятного <mark>мало, чтобы хотелось убираться каждый день</mark>."]},
+    {t:"Когда в детской слишком чисто: почему это тоже стоит заметить",
+     g:"Стерильный порядок у ребенка тоже стоит заметить.",
+     b:["Бывает и наоборот: ребенок не выносит ни одной крошки на ковре, сразу моет обувь после прогулки, а любой беспорядок выводит его из себя.",
+        "Ставить диагнозы по чистоте не нужно. Полезно понять, <mark>почему ребенку так трудно выдержать неидеальное</mark>. Иногда за этим стоит повышенная тревожность или сильная потребность все контролировать, и тогда с этим вопросом стоит прийти к психологу."]},
+    {t:"Бардак - просто бардак: где факт, а где чувства",
+     g:"Разбросанные вещи и раздражение из-за них - две разные задачи.",
+     b:["Усталый родитель приходит домой, а в комнате все то же. Мозг быстро приписывает беспорядку значение: <mark>меня не слышат, не уважают, не ценят мой труд</mark>, я одна все тащу. Подключаются и страхи: что из него вырастет, если он уже сейчас такой.",
+        "Психолог Елена рассказывает и о собственном опыте. Когда ее дочке было четыре, вид дивана, заваленного игрушками, по вечерам вызывал у нее отчаяние и ощущение, что все плохо. Злость приходила первой и <mark>защищала более тонкие чувства</mark>: грусть и безысходность.",
+        "Когда факт и чувства разделились, стало понятно, что делать. Ребенка можно учить убирать игрушки. А со своими чувствами разбираться отдельно, не обрушивая их на ребенка."]},
+    {t:"Приемлемый бардак: как разделить правила дома и зону ребенка",
+     g:"Чисто так, как хочет родитель, не будет. Зато можно договориться.",
+     b:["Завести кошку и ждать, что она никогда не тронет шторы, значит заранее обречь себя на страдание. С детством так же: <mark>вместе с ребенком в дом приходит хаос</mark>, и это цена, на которую мы соглашаемся.",
+        "Помогает отделить действительно нужное от своих представлений о красоте. Место, где ребенок делает уроки, должно быть чистым, а остальная часть стола может быть завалена скотчем и фломастерами. Из шкафа ничего не должно вываливаться, а <mark>как вещи лежат внутри, решает ребенок</mark>. Родитель может помочь: купить коробки и контейнеры.",
+        "У ребенка тоже есть права в этом доме. Если правило нужно только для красоты, стоит спросить себя, почему нельзя по-другому."]},
+    {t:"Если ребенок наотрез отказывается убираться",
+     g:"Возможно, дело уже в отношениях.",
+     b:["Иногда задача слишком сложная или прозвучала жестко: только так и никак иначе. Тогда ребенок чувствует давление и сопротивляется.",
+        "Если правила обсуждали мягко и с уважением к его взгляду, а он все равно активно их саботирует, стоит подумать, <mark>что он хочет до вас донести</mark>. Тогда разговор идет уже об отношениях между вами.",
+        "Наказания здесь не помогают. Они портят отношения и пугают, и ребенок начинает убираться из страха. Стоит спросить себя: <mark>нужен ли нам порядок такой ценой?</mark>"]}
+  ];
+
+  var QS = [
+    {q:"Как убирались в моей семье, когда я росла?", h:"Раз в неделю всей семьей, понемногу каждый день, кто-то один за всех?"},
+    {q:"Как я убираюсь сейчас?", h:"Похоже ли это на то, чего я жду от ребенка?"},
+    {q:"Чего я жду от ребенка и умеет ли он это уже?", h:"Делали ли мы это вместе хотя бы несколько раз?"},
+    {q:"Что я чувствую, когда вижу беспорядок, и о чем это чувство?", h:"Усталость, обида, тревога за будущее, стыд перед другими?"},
+    {q:"Какой беспорядок в нашем доме можно отпустить?", h:"Что нужно для жизни дома, а что относится к моим представлениям о красоте?"},
+    {q:"Если ребенок сопротивляется любому правилу, что он хочет мне сказать?", h:"Может быть, задача слишком сложная или прозвучала слишком жестко?"}
+  ];
+
+  var FEEL = [
+    {t:"Я так устала", g:"tired"},{t:"Мне негде отдохнуть", g:"tired"},{t:"Я одна все тащу", g:"tired"},
+    {t:"Меня не слышат", g:"respect"},{t:"Меня не уважают", g:"respect"},{t:"Мой труд никто не ценит", g:"respect"},
+    {t:"Что из него вырастет", g:"future"},{t:"Он и учиться так будет", g:"future"},
+    {t:"Я плохая мама", g:"self"},{t:"Я не справляюсь", g:"self"},{t:"Стыдно, если кто-то увидит", g:"self"}
+  ];
+  var FEEL_TEXT = {
+    tired:"Похоже, вам в первую очередь нужен отдых. Злость на беспорядок часто оказывается усталостью, которой не нашлось другого выхода. Подумайте, кто или что может разгрузить вас хотя бы на один вечер в неделю.",
+    respect:"Разбросанные вещи вы читаете как знак, что вас не слышат. Ребенок, который не убрал носки, чаще всего просто заигрался или забыл. Если ощущение, что вас не ценят, появляется и в других ситуациях, о нем стоит поговорить отдельно.",
+    future:"Носки на полу легко превращаются в картину всей будущей жизни ребенка. На деле это этап: упорядочивать то, что вокруг, ребенок учится постепенно.",
+    self:"Беспорядок задевает ваш образ себя как родителя. Навык убираться складывается у ребенка годами, и то, что его пока нет, ничего не говорит о том, хороший ли вы родитель."
+  };
+
+  var ITEMS = [
+    "Одежда на полу","Как сложены вещи в ящиках","Место, где делаются уроки","Творческий беспорядок на остальной части стола",
+    "Игрушки в шкафу и коробках","Мелочи на полу в день уборки","Грязная посуда и огрызки в комнате","Незаправленная кровать",
+    "Рисунки и поделки на стенах","Рюкзак и куртка в прихожей"
+  ];
+
+  var STAIRS = [
+    ["Убираем вместе","Мама показывает сама: поиграли в кубики, сложили их вместе и только потом взяли книжку."],
+    ["Положи, прежде чем взять","Прежде чем взять новую игрушку, ребенок кладет на место предыдущую."],
+    ["Встреча с последствиями","Пролил воду - вытираем. Сначала вместе, потом сам."],
+    ["Кровать по шагам","Сначала подушка на место, потом игрушка, потом одеяло, а позже и покрывало сверху."],
+    ["Одна понятная задача","«Сегодня мою полы, освободи, пожалуйста, пол». Задача короткая, и понятно, зачем она."],
+    ["Своя зона и понятное время","Например, 15 минут в день в одной зоне, которую ребенок выбирает сам. Напоминает пока родитель."],
+    ["Замечает сам","Ребенок сам видит завал и просит помочь или справляется один."]
+  ];
+
+  var COUNCIL = [
+    "Назовите тему: сегодня мы договариваемся о правилах нашего дома.",
+    "Признайте вместе, что беспорядок есть, и расскажите, что для вас важно и почему.",
+    "Выберите одну-две конкретные задачи, например разбирать стол раз в неделю или убираться 15 минут в день в одной зоне.",
+    "Спросите ребенка, сможет ли он это выполнять и что ему поможет.",
+    "Договоритесь, как вы будете напоминать. Первое время напоминать придется.",
+    "Принимайте уборку такой, какой она получилась, без критики."
+  ];
+
+  var EX_LABELS = {rule:"Наше правило", remind:"Как я буду напоминать", help:"Чем я могу помочь"};
+
+  function fresh(){ return {stars:{}, q:{}, feel:{}, val:{}, custom:[], ex:{}, tlen:15}; }
+  var S = fresh();
+  try{ var raw = localStorage.getItem(KEY); if(raw){ var p = JSON.parse(raw); for(var k in S){ if(p && p[k]!=null) S[k]=p[k]; } } }catch(e){}
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} renderNotes(); }
+
+  function el(tag, attrs, text){ var n=document.createElement(tag); if(attrs){ for(var a in attrs){ if(a==="class") n.className=attrs[a]; else n.setAttribute(a, attrs[a]); } } if(text!=null) n.textContent=text; return n; }
+  var STAR_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.7z"/></svg>';
+
+  [["listenVk", VK_URL], ["listenTg", TG_URL]].forEach(function(p){ if(p[1]){ var b=document.getElementById(p[0]); b.href=p[1]; b.hidden=false; } });
+
+  // ideas
+  var ideasBox = document.getElementById("ideas");
+  IDEAS.forEach(function(it, i){
+    var card = el("article",{class:"idea"});
+    var top = el("div",{class:"idea-top"});
+    top.appendChild(el("span",{class:"num","aria-hidden":"true"}, String(i+1)));
+    top.appendChild(el("h3",null,it.t));
+    card.appendChild(top);
+    card.appendChild(el("p",{class:"gist"},it.g));
+    var body = el("div",{class:"idea-body",id:"idea-body-"+i}); body.hidden = true;
+    it.b.forEach(function(par){ var pe=el("p"); pe.innerHTML=par; body.appendChild(pe); });
+    card.appendChild(body);
+    var foot = el("div",{class:"idea-foot"});
+    var more = el("button",{class:"link-btn",type:"button","aria-expanded":"false","aria-controls":"idea-body-"+i},"Читать подробнее");
+    more.addEventListener("click", function(){ var open = body.hidden; body.hidden = !open; more.setAttribute("aria-expanded", String(open)); more.textContent = open ? "Свернуть" : "Читать подробнее"; if(open){ Array.prototype.forEach.call(body.querySelectorAll("mark"), watch); } });
+    foot.appendChild(more);
+    var star = el("button",{class:"star",type:"button","aria-pressed":S.stars[i]?"true":"false"});
+    star.innerHTML = STAR_SVG + "<span>"+(S.stars[i]?"Сохранено":"Сохранить")+"</span>";
+    star.addEventListener("click", function(){ S.stars[i] = !S.stars[i]; if(!S.stars[i]) delete S.stars[i]; star.setAttribute("aria-pressed", S.stars[i]?"true":"false"); star.querySelector("span").textContent = S.stars[i]?"Сохранено":"Сохранить"; save(); });
+    foot.appendChild(star);
+    card.appendChild(foot);
+    ideasBox.appendChild(card);
+  });
+
+  // questions
+  var qsBox = document.getElementById("qs");
+  function autosize(t){ if(!t.value){ t.style.height=""; return; } t.style.height="auto"; t.style.height = Math.max(64, t.scrollHeight+2)+"px"; }
+  QS.forEach(function(it, i){
+    var box = el("div",{class:"q"});
+    box.appendChild(el("span",{class:"num","aria-hidden":"true"},String(i+1)));
+    box.appendChild(el("label",{for:"q"+i},it.q));
+    box.appendChild(el("p",{class:"hint"},it.h));
+    var ta = el("textarea",{id:"q"+i,rows:"2"}); ta.value = S.q[i]||"";
+    ta.addEventListener("input", function(){ if(ta.value.trim()) S.q[i]=ta.value; else delete S.q[i]; autosize(ta); updateProgress(); save(); });
+    box.appendChild(ta);
+    qsBox.appendChild(box);
+    setTimeout(function(){ autosize(ta); },0);
+  });
+  function updateProgress(){ var n=0; for(var i=0;i<QS.length;i++){ if(S.q[i] && S.q[i].trim()) n++; } document.getElementById("qCount").textContent = "Отвечено: "+n+" из "+QS.length; document.getElementById("qBar").style.width = (n/QS.length*100)+"%"; }
+  updateProgress();
+
+  // fact and feelings
+  var feelBox=document.getElementById("feel");
+  FEEL.forEach(function(f){
+    var b=el("button",{type:"button",class:"toggle","aria-pressed":S.feel[f.t]?"true":"false"},f.t);
+    b.addEventListener("click",function(){ if(S.feel[f.t]) delete S.feel[f.t]; else S.feel[f.t]=true; b.setAttribute("aria-pressed",S.feel[f.t]?"true":"false"); renderFeel(); save(); });
+    feelBox.appendChild(b);
+  });
+  var GROUP_NAME={tired:"усталость", respect:"обида", future:"тревога", self:"сомнения в себе"};
+  function plural(n){ var a=n%10, b=n%100; if(a===1&&b!==11) return "мысль"; if(a>=2&&a<=4&&(b<12||b>14)) return "мысли"; return "мыслей"; }
+  function renderFeel(){
+    var picked=FEEL.filter(function(f){ return S.feel[f.t]; });
+    var m=document.getElementById("fxMsg"), sp=document.getElementById("split");
+    var groups=[]; ["tired","respect","future","self"].forEach(function(g){ if(picked.some(function(f){return f.g===g;})) groups.push(g); });
+    document.getElementById("fxCnt").textContent = picked.length ? picked.length+" "+plural(picked.length) : "Пока ничего";
+    var gn=groups.map(function(g){return GROUP_NAME[g];}).join(", ");
+    document.getElementById("fxGrp").textContent = picked.length ? gn.charAt(0).toUpperCase()+gn.slice(1) : "отметьте мысли выше";
+    sp.style.setProperty("--sep", String(Math.min(1, picked.length/4)));
+    m.classList.toggle("on", picked.length>0);
+    if(!picked.length){ m.textContent="Чем больше мыслей вы отметите, тем дальше разойдутся круги. Здесь появится подсказка."; return; }
+    m.innerHTML="";
+    groups.forEach(function(g){ m.appendChild(el("p",null,FEEL_TEXT[g])); });
+    m.appendChild(el("p",{class:"fx-end"},"Беспорядок и чувства из-за него можно решать по отдельности: ребенка учить порядку, а о себе позаботиться."));
+  }
+  renderFeel();
+
+  // map of order
+  var OPTS=[["rule","Правило дома","o-fear"],["kid","Зона ребенка","o-want"],["none","Не знаю","o-none"]];
+  function allItems(){ return ITEMS.concat(S.custom); }
+  function renderMap(){
+    var list=document.getElementById("vlist"); list.innerHTML="";
+    allItems().forEach(function(v, i){
+      var row=el("div",{class:"vrow"});
+      row.appendChild(el("div",{class:"vname",id:"vn"+i},v));
+      var seg=el("div",{class:"seg",role:"radiogroup","aria-labelledby":"vn"+i});
+      OPTS.forEach(function(o){
+        var b=el("button",{type:"button",role:"radio",class:o[2],"aria-checked":S.val[v]===o[0]?"true":"false"},o[1]);
+        b.addEventListener("click",function(){ if(S.val[v]===o[0]) delete S.val[v]; else S.val[v]=o[0]; Array.prototype.forEach.call(seg.children,function(x,k){ x.setAttribute("aria-checked", S.val[v]===OPTS[k][0]?"true":"false"); }); save(); renderMapResult(); });
+        seg.appendChild(b);
+      });
+      row.appendChild(seg); list.appendChild(row);
+    });
+    renderMapResult();
+  }
+  function renderMapResult(){
+    var all=allItems(), rule=[], kid=[], done=0;
+    all.forEach(function(v){ if(S.val[v]) done++; if(S.val[v]==="rule") rule.push(v); if(S.val[v]==="kid") kid.push(v); });
+    document.getElementById("vcount").textContent="Отмечено: "+done+" из "+all.length;
+    var show=done>=3; document.getElementById("vresult").hidden=!show;
+    if(!show) return;
+    document.getElementById("resRule").textContent = rule.length ? rule.join(", ") : "Пока ни одного пункта.";
+    document.getElementById("resKid").textContent = kid.length ? kid.join(", ") : "Пока ни одного пункта.";
+    var t;
+    if(!rule.length) t="Вы пока не выбрали ни одного правила. Подумайте, без чего вашему дому правда трудно, например без чистого места для уроков или свободного пола в день уборки. С этого можно начать.";
+    else if(rule.length>3) t="Правил получилось много: "+rule.length+". Ребенку легче выполнять одно-два четких правила, а остальные можно добавить позже. Выберите, с какого начать, и обсудите его на семейном совете.";
+    else t="Это хорошая основа для семейного совета. Возьмите одно правило из левого столбца и договоритесь о нем с ребенком, а правый столбец оставьте ему: там его порядок.";
+    document.getElementById("resText").textContent=t;
+  }
+  document.getElementById("addForm").addEventListener("submit", function(e){
+    e.preventDefault(); var inp=document.getElementById("addInput"); var v=inp.value.trim();
+    if(v && allItems().indexOf(v)===-1){ S.custom.push(v); save(); renderMap(); }
+    inp.value="";
+  });
+  renderMap();
+
+  // stairs and council
+  var stairs=document.getElementById("stairs");
+  STAIRS.forEach(function(s,i){
+    var li=el("li",{style:"--i:"+i});
+    li.appendChild(el("span",{class:"num","aria-hidden":"true"},String(i+1)));
+    li.appendChild(el("b",null,s[0]));
+    li.appendChild(el("span",{class:"st-t"},s[1]));
+    stairs.appendChild(li);
+  });
+  var cs=document.getElementById("councilSteps");
+  COUNCIL.forEach(function(p,i){ var li=el("li"); li.appendChild(el("span",{class:"num","aria-hidden":"true"},String(i+1))); li.appendChild(el("span",null,p)); cs.appendChild(li); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-ex]"), function(f){
+    var k=f.getAttribute("data-ex"); f.value=S.ex[k]||"";
+    f.addEventListener("input",function(){ if(f.value.trim()) S.ex[k]=f.value; else delete S.ex[k]; autosize(f); save(); });
+    setTimeout(function(){ autosize(f); },0);
+  });
+
+  // timer
+  var tLenBox=document.getElementById("tLen"), tTime=document.getElementById("tTime"), tProg=document.getElementById("tProg"), tStart=document.getElementById("tStart"), tMsg=document.getElementById("tMsg");
+  var total=S.tlen*60, left=total, endAt=0, tick=null;
+  [5,10,15].forEach(function(m){
+    var b=el("button",{type:"button",role:"radio",class:"toggle","aria-checked":S.tlen===m?"true":"false","aria-pressed":S.tlen===m?"true":"false"},m+" мин");
+    b.addEventListener("click",function(){ if(tick) return; S.tlen=m; total=left=m*60; Array.prototype.forEach.call(tLenBox.children,function(x){ var on=x===b; x.setAttribute("aria-checked",on?"true":"false"); x.setAttribute("aria-pressed",on?"true":"false"); }); drawT(); tMsg.textContent=""; save(); });
+    tLenBox.appendChild(b);
+  });
+  function fmt(s){ var m=Math.floor(s/60), r=s%60; return (m<10?"0":"")+m+":"+(r<10?"0":"")+r; }
+  function drawT(){ tTime.textContent=fmt(Math.ceil(left)); tProg.style.strokeDashoffset = String(1 - left/total); }
+  function stop(){ clearInterval(tick); tick=null; tStart.textContent = left>0 && left<total ? "Продолжить" : "Старт"; }
+  tStart.addEventListener("click",function(){
+    if(tick){ left=Math.max(0,(endAt-Date.now())/1000); stop(); return; }
+    if(left<=0) left=total;
+    endAt=Date.now()+left*1000; tStart.textContent="Пауза"; tMsg.textContent="Музыку погромче, время пошло.";
+    tick=setInterval(function(){ left=Math.max(0,(endAt-Date.now())/1000); drawT(); if(left<=0){ stop(); tStart.textContent="Еще раз"; tMsg.textContent="Время вышло! Посмотрите вместе, что получилось, и скажите спасибо."; } },250);
+  });
+  document.getElementById("tReset").addEventListener("click",function(){ stop(); left=total; drawT(); tStart.textContent="Старт"; tMsg.textContent=""; });
+  drawT();
+
+
+  // комната: порядок держится недолго
+  var ROOM={
+    paper:[[92,240,-12,1.3],[588,278,12,1]], sock:[[132,122,-25,1.3],[600,298,22,1]], block:[[242,102,12,1.3],[536,302,6,1]],
+    ball:[[372,168,0,1.3],[574,304,0,1]], crayon:[[172,332,30,1.3],[552,272,-62,1]], car:[[302,356,-8,1.3],[506,314,0,1]],
+    book:[[442,88,18,1.3],[470,300,-10,1]], apple:[[546,178,0,1.3],[522,290,8,1]], sock2:[[258,226,40,1.3],[490,298,-24,1]], star:[[384,292,15,1.3],[566,286,0,1]]
+  };
+  var its=Array.prototype.slice.call(document.querySelectorAll("#items .it"));
+  var reduce=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  function tf(p,dy){ return "translate("+p[0]+"px,"+(p[1]+(dy||0))+"px) rotate("+p[2]+"deg) scale("+(p[3]||1)+")"; }
+  function place(mode,stagger){ its.forEach(function(g,i){ var p=ROOM[g.getAttribute("data-k")][mode==="t"?1:0]; g.style.transitionDelay=(stagger?i*stagger:0)+"ms"; g.style.transform=tf(p); g.style.opacity="1"; }); }
+  its.forEach(function(g){ var p=ROOM[g.getAttribute("data-k")][0]; g.style.transition="none"; g.style.transform=tf(p, reduce?0:-90); g.style.opacity=reduce?"1":"0"; });
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ its.forEach(function(g){ g.style.transition=""; }); place("m", reduce?0:70); }); });
+  var tidyBtn=document.getElementById("tidyBtn"), cap=document.getElementById("roomCap"), busy=false;
+  tidyBtn.addEventListener("click",function(){
+    if(busy) return; busy=true; tidyBtn.disabled=true;
+    place("t",45); cap.textContent="Чисто! Надолго ли?";
+    setTimeout(function(){
+      place("m",110); cap.textContent="Детство вернулось на свое место. В доме с ребенком так и бывает.";
+      setTimeout(function(){ busy=false; tidyBtn.disabled=false; tidyBtn.textContent="Навести порядок еще раз"; },1500);
+    }, reduce?1800:2800);
+  });
+
+  // оживление: выделения, карточки, рисунок, прогресс чтения
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("on"); io.unobserve(e.target); } }); },{threshold:0.35}) : null;
+  function watch(n){ if(io) io.observe(n); else n.classList.add("on"); }
+  Array.prototype.forEach.call(document.querySelectorAll("mark,.idea,.sketch,.stairs"), watch);
+  var rb=document.getElementById("readbar"), ticking=false;
+  function upd(){ var h=document.documentElement; var max=h.scrollHeight-window.innerHeight; rb.style.width=(max>0?Math.min(100,(window.scrollY/max)*100):0)+"%"; ticking=false; }
+  window.addEventListener("scroll",function(){ if(!ticking){ ticking=true; requestAnimationFrame(upd); } },{passive:true});
+  upd();
+
+  // notes
+  function compile(){
+    var out=[];
+    var st=Object.keys(S.stars).map(Number).sort(function(a,b){return a-b;});
+    if(st.length){ out.push("Мысли, которые откликнулись:"); st.forEach(function(i){ out.push("• "+IDEAS[i].t); }); out.push(""); }
+    var qa=[]; QS.forEach(function(it,i){ if(S.q[i]&&S.q[i].trim()){ qa.push(it.q); qa.push(S.q[i].trim()); qa.push(""); } });
+    if(qa.length){ out.push("Вопросы к себе:"); out=out.concat(qa); }
+    var fl=FEEL.filter(function(f){return S.feel[f.t];}).map(function(f){return f.t;});
+    if(fl.length){ out.push("Что я вижу в беспорядке: "+fl.join(", ")); out.push(""); }
+    var r=[],k=[]; allItems().forEach(function(v){ if(S.val[v]==="rule") r.push(v); if(S.val[v]==="kid") k.push(v); });
+    if(r.length||k.length){ out.push("Правила дома: "+(r.join(", ")||"пока нет")); out.push("Зона ребенка: "+(k.join(", ")||"пока нет")); out.push(""); }
+    var ex=[]; Object.keys(EX_LABELS).forEach(function(key){ if(S.ex[key]&&S.ex[key].trim()) ex.push(EX_LABELS[key]+": "+S.ex[key].trim()); });
+    if(ex.length){ out.push("Семейный совет:"); out=out.concat(ex); out.push(""); }
+    return out.join("\n").trim();
+  }
+  function renderNotes(){
+    var t=compile(), box=document.getElementById("notes");
+    if(t){ box.textContent=TITLE+"\n\n"+t; box.classList.remove("empty"); }
+    else { box.textContent="Пока здесь пусто. Отметьте мысль звездочкой или ответьте на любой вопрос, и запись появится здесь."; box.classList.add("empty"); }
+  }
+  renderNotes();
+
+  var status=document.getElementById("status");
+  document.getElementById("copyBtn").addEventListener("click",function(){
+    var t=compile(); var fb=document.getElementById("copyFallback");
+    if(!t){ status.textContent="Пока копировать нечего: сначала сделайте хотя бы одну запись."; return; }
+    var full=TITLE+"\n\n"+t;
+    function fallback(){ fb.value=full; fb.hidden=false; fb.focus(); fb.select(); status.textContent="Текст выделен ниже: скопируйте его вручную и вставьте в заметки."; }
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(function(){ fb.hidden=true; status.textContent="Записи скопированы. Вставьте их в заметки, чтобы сохранить."; }, fallback);
+      } else fallback();
+    }catch(e){ fallback(); }
+  });
+  var clearBtn=document.getElementById("clearBtn"), armTimer=null;
+  clearBtn.addEventListener("click",function(){
+    if(!clearBtn.classList.contains("armed")){
+      clearBtn.classList.add("armed"); clearBtn.textContent="Нажмите еще раз, чтобы удалить";
+      armTimer=setTimeout(function(){ clearBtn.classList.remove("armed"); clearBtn.textContent="Очистить все"; },5000);
+      return;
+    }
+    clearTimeout(armTimer);
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    location.reload();
+  });
+})();
+</script>
+</body>
+</html>
