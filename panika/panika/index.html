@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
+<title>Паническая атака: как она устроена, мифы и самопомощь</title>
+<meta name="description" content="Интерактивный конспект подкаста InTreatment: как устроена паническая атака, что правда в самых частых страхах и как помочь себе во время приступа и между приступами.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Паническая атака: как она устроена, мифы и самопомощь - конспект подкаста InTreatment">
+<meta property="og:description" content="Главные мысли, разбор мифов, вопросы к себе и упражнения на самопомощь">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* VOICE: бережный и спокойный, без медицинского холода.
+   IDEA: ладонь, которую обводят пальцем другой руки, - страница дышит вместе с читателем.
+   PICTURE: ладонь с бегущей по контуру точкой на первом экране; пунктирный круг атаки ниже (мотив знака InTreatment).
+   COLOUR/TYPE: дизайн-система InTreatment - белый, кремовый, мята, беж, лаванда, графит; Playfair Display 400 + Helvetica Neue; кнопки 12px, поля 10px.
+   LAYOUT: журнальная колонка в полосах на всю ширину; тема всегда светлая. */
+:root{--gut:clamp(22px,5vw,48px);--bg:#FFFFFF;--cream:#FAF9F7;--ink:#1A1816;--text:#2D2C2A;--action:#181616;--muted:#6E6963;--line:#E4DFD7;--input-line:#00000017;--mint:#E2E9E9;--beige:#EFE9E3;--lav:#E7E4EE;--accent:#DEEBE1;--mint-deep:#C9D6D6;--beige-deep:#E2D6C8;--lav-deep:#D6D1E2;--serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--r:20px;color-scheme:only light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:64px}
+html,body{max-width:100%;overflow-x:clip}
+body{margin:0;background:#FFFFFF;color:#2D2C2A;font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button,input,textarea{color-scheme:only light;font-family:var(--sans)}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--text);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.wrap{max-width:1128px;margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.band{padding-block:76px}.band.cream{background:var(--cream)}.narrow{max-width:700px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,5.8vw,66px);line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15}h3{font-size:22px;line-height:1.25}
+h1 em,h2 em,h3 em{font-style:italic}
+p{margin:0}
+.kicker{font-size:13px;letter-spacing:.04em;color:var(--muted)}
+.lead{font-size:clamp(18px,2.1vw,20px);line-height:1.55;max-width:60ch}
+.sub{color:var(--muted);max-width:62ch}
+.sechead{display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 20px;border:1px solid var(--action);border-radius:12px;background:var(--action);color:#fff;font:500 15px/1.3 var(--sans);text-decoration:none;cursor:pointer;transition:opacity .18s ease}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--text)}
+.btn:disabled{opacity:.5;cursor:default}
+.mark{width:24px;height:16px;flex:0 0 auto}
+.mark .ring{transition:transform .18s ease;transform-origin:17px 8px}
+@media (hover:hover){.btn:hover .mark .ring{transform:rotate(90deg)}}
+.num{flex:0 0 auto;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:16px;color:var(--ink)}
+.status{font-size:14px;color:var(--muted);min-height:1.4em}
+textarea,input[type=text]{width:100%;font:16px/1.5 var(--sans);color:var(--text);background:var(--bg);border:1px solid var(--input-line);border-radius:10px;padding:12px 14px;resize:vertical}
+textarea{min-height:72px;height:72px;max-height:60vh}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--text)}
+mark{--hl:#E8D6C2;background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 42%;color:inherit;padding:0 .08em;border-radius:2px}
+.js mark{background-size:0% 42%;transition:background-size 1s cubic-bezier(.3,.7,.2,1) .15s}.js mark.on{background-size:100% 42%}
+.tc{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(26,24,22,.14);background:rgba(255,255,255,.7);color:var(--ink);border-radius:999px;padding:6px 12px 6px 8px;font:14px/1 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer;min-height:34px;transition:background .18s ease}
+.tc:hover{background:#fff}
+.tc i{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--action);color:#fff}
+.tc i svg{width:8px;height:8px;margin-left:1px}
+.tc.static{cursor:default;padding-left:12px;background:rgba(255,255,255,.55);border-color:transparent}
+.tc.playing{background:var(--accent);border-color:var(--accent)}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.r1{animation-delay:.05s}.r2{animation-delay:.15s}.r3{animation-delay:.3s}.r4{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js mark{background-size:100% 42%}}
+@media (max-width:820px){.band{padding-block:54px}}
+</style>
+
+<style>
+.entry{background:var(--bg);border:1px solid var(--line);border-radius:28px;padding:26px 26px 18px;display:flex;flex-direction:column;box-shadow:0 30px 60px -40px rgba(26,24,22,.35)}
+.entry-title{font-family:var(--serif);font-size:clamp(24px,2.4vw,30px);line-height:1.15;color:var(--ink);margin:0 0 10px}
+.erow{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 4px;border-top:1px solid var(--line);text-decoration:none;color:var(--text);transition:background .18s ease}
+.erow:hover{background:var(--cream)}
+.eq{font-size:16px;line-height:1.35}
+.eto{flex:0 0 auto;font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.eto::after{content:"";width:7px;height:7px;border-right:1.4px solid currentColor;border-top:1.4px solid currentColor;transform:rotate(45deg)}
+.erow.go .eto{color:var(--ink);background:var(--accent);border-radius:999px;padding:6px 12px}
+.tocrow{display:flex;align-items:center;gap:12px}
+.toc .toc-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:var(--action);color:#fff;font-size:14px;border-radius:12px;padding:8px 14px;min-height:38px}
+.toc .toc-go:hover{background:var(--action)}
+@media (hover:hover){.toc-go:hover .mark .ring{transform:rotate(90deg)}}
+.toc .sm-t{display:none}
+@media (max-width:820px){.toc .lg-t{display:none}.toc .sm-t{display:inline}.toc .toc-go{padding:8px 12px;gap:6px}.toc .toc-go .mark{width:18px}}
+@media (max-width:520px){.erow{flex-direction:column;align-items:flex-start;gap:6px;padding:14px 2px}.entry{padding:22px 20px 14px}}
+.soft-cta{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;background:var(--mint);border-radius:var(--r);padding:20px 24px}
+.soft-cta p{flex:1 1 360px;margin:0;font-size:16px;line-height:1.5;color:var(--text)}
+.soft-cta .btn{flex:0 0 auto}
+.ex.palm-ex{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:28px;align-items:center}
+.palm-text{display:flex;flex-direction:column;gap:14px;min-width:0}
+.muted-s{font-size:14px;color:var(--muted)}
+.palm-ex .palm{background:var(--cream);border:0;box-shadow:none;border-radius:var(--r)}
+@media (max-width:900px){.ex.palm-ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js");</script>
+
+<style>
+.hero{padding-block:52px 64px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.hero-text{display:flex;flex-direction:column;gap:22px;min-width:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{border-radius:999px;padding:6px 14px;font-size:14px;background:var(--mint)}
+.fact:nth-child(2){background:var(--beige)}.fact:nth-child(3){background:var(--lav)}.fact:nth-child(4){background:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.palm{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:28px;padding:28px 28px 24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 28px;align-items:center;box-shadow:0 30px 60px -40px rgba(26,24,22,.35)}
+.palm svg{width:100%;max-width:260px;height:auto;display:block;margin:0 auto;overflow:visible;cursor:pointer}
+.palm .fill{fill:var(--beige)}
+.palm .edge{fill:none;stroke:#D9CBBB;stroke-width:1.4;stroke-linejoin:round}
+.palm .cuff{fill:var(--lav)}
+.palm .seg{fill:none;stroke:var(--text);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.palm .seg.in{stroke:#7FA3A3}.palm .seg.out{stroke:#A88A6E}
+.palm .tip{fill:var(--action)}
+.palm .halo{fill:var(--mint-deep);opacity:.7;transform-box:fill-box;transform-origin:center}
+.palm.on .halo{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.6);opacity:.25}}
+.pside{display:flex;flex-direction:column;align-items:stretch;gap:16px;min-width:0;text-align:center}
+.pword{font-family:var(--serif);font-size:clamp(28px,2.8vw,36px);line-height:1.1;color:var(--ink);min-height:1.1em;white-space:nowrap}
+.pcount{display:flex;gap:6px;justify-content:center;min-height:12px}
+.pcount i{width:12px;height:12px;border-radius:50%;background:var(--line);transition:background .18s}
+.pcount i.on{background:var(--text)}
+.pmeta{font-size:14px;line-height:1.45;color:var(--muted);min-height:2.9em;display:flex;align-items:center;justify-content:center;margin:0}
+.pside .btn{width:100%;justify-content:center}
+.trow{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--muted)}
+.tempo{display:inline-flex;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.tempo button{border:0;background:transparent;border-radius:999px;padding:0 12px;font:14px/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--muted);cursor:pointer;min-height:32px;transition:background .18s ease,color .18s ease}
+.tempo button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(26,24,22,.12)}
+.palm .legend{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.lg{display:inline-block;width:16px;height:2.5px;border-radius:2px}.lg.in{background:#7FA3A3}.lg.out{background:#A88A6E}.lg.hold{width:7px;height:7px;border-radius:50%;background:var(--action)}
+@media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:520px){.palm{grid-template-columns:minmax(0,1fr);padding:20px 18px 18px;gap:14px}.palm svg{max-width:220px}.palm .legend{gap:6px 12px;font-size:12px}.legend span{gap:6px}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker rise r1">Подкаст InTreatment · интерактивный конспект</p>
+      <h1 class="rise r2">Паническая атака: <em>как она устроена</em>, мифы и самопомощь</h1>
+      <p class="lead rise r3">Сердце колотится, не хватает воздуха, и кажется, что сейчас случится непоправимое. Через несколько минут все проходит, а страх, что это повторится, остается надолго. Главные мысли из разговора с психологом InTreatment Даной: что происходит с телом во время атаки, откуда она берется, что правда в самых частых страхах и как помочь себе.</p>
+      <div class="facts rise r4" aria-label="Что внутри">
+        <span class="fact">9 главных мыслей</span>
+        <span class="fact">6 мифов</span>
+        <span class="fact">6 вопросов к себе</span>
+        <span class="fact">6 практик</span>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#mysli">Начать с главных мыслей</a>
+        <a class="btn ghost" id="listenVk" href="#" target="_blank" rel="noopener" hidden>Слушать во ВКонтакте</a>
+        <a class="btn ghost" id="listenTg" href="#" target="_blank" rel="noopener" hidden>Слушать в Telegram</a>
+      </div>
+    </div>
+    <aside class="entry" aria-label="С чего начать">
+      <p class="entry-title">Что вас сейчас волнует?</p>
+      <a class="erow" href="#krug"><span class="eq">Сердце колотится, и кажется, что это конец</span><span class="eto">Как устроена атака</span></a>
+      <a class="erow" href="#mify"><span class="eq">Страшно, что умру, задохнусь или сойду с ума</span><span class="eto">Мифы</span></a>
+      <a class="erow" href="#praktiki"><span class="eq">Хочу помочь себе прямо сейчас</span><span class="eto">Практики</span></a>
+      <a class="erow" href="#voprosy"><span class="eq">Хочу понять, что запускает мои атаки</span><span class="eto">Вопросы к себе</span></a>
+      <a class="erow go" href="#zapis"><span class="eq">Хочу разобраться с атаками вместе с психологом</span><span class="eto">Записаться</span></a>
+    </aside>
+  </div>
+</header>
+
+<style>
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+.toc .wrap{padding-block:8px}.toc-links{flex:1 1 auto;min-width:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.toc-links::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;text-decoration:none;font-size:14px;color:var(--text);padding:8px 14px;border-radius:10px}.toc a:hover{background:var(--accent)}
+.readbar{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}.readbar i{display:block;height:100%;width:0;background:var(--text)}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.note{background:var(--beige);border-radius:var(--r);padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.note.plain{background:var(--bg);border:1px solid var(--line)}
+.note strong{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--ink)}
+@media (max-width:820px){.intro-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav class="toc" aria-label="Разделы конспекта">
+  <div class="readbar" aria-hidden="true"><i id="readbar"></i></div>
+  <div class="wrap tocrow">
+    <div class="toc-links">
+      <a href="#mysli">Главные мысли</a>
+      <a href="#krug">Как устроена атака</a>
+      <a href="#mify">Мифы</a>
+      <a href="#voprosy">Вопросы к себе</a>
+      <a href="#praktiki">Практики</a>
+      <a href="#zapisi">Ваши записи</a>
+    </div>
+    <a class="toc-go" href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 24 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="currentColor"/><circle class="ring" cx="17" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-dasharray="2 2"/></svg><span class="lg-t">Записаться к психологу</span><span class="sm-t">Записаться</span></a>
+  </div>
+</nav>
+
+<main>
+  <section class="band">
+    <div class="wrap intro-grid">
+      <div class="note">
+        <strong>Как пользоваться конспектом</strong>
+        <p>Читайте мысли, сохраняйте то, что откликнулось, проверяйте мифы и отвечайте на вопросы прямо на странице. Минуты под карточками ведут в нужное место выпуска. Все, что вы напишете, соберется в разделе «Ваши записи». <mark>Записи хранятся только в вашем браузере</mark>, их никто не увидит.</p>
+      </div>
+      <div class="note plain">
+        <strong>Прежде чем начать</strong>
+        <p>Если приступ случился впервые, сначала покажитесь врачу и проверьте сердце: так спокойнее и вам, и специалисту. Если болит в груди и боль не проходит, вызывайте скорую по номеру 103 или 112. Если атаки повторяются, <mark>это повод обратиться к психологу или психиатру</mark>. Конспект не заменяет консультацию.</p>
+      </div>
+    </div>
+  </section>
+
+<style>
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.idea{border-radius:var(--r);padding:26px 26px 22px;min-height:236px;display:flex;flex-direction:column;gap:14px;min-width:0;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.idea:nth-child(3n+1){background:var(--mint)}.idea:nth-child(3n+2){background:var(--beige)}.idea:nth-child(3n){background:var(--lav)}
+.idea:nth-child(3n+1) mark{--hl:#B3C8C8}.idea:nth-child(3n+2) mark{--hl:#D8C4AD}.idea:nth-child(3n) mark{--hl:#C6BBDA}
+.idea:last-child:nth-child(odd){grid-column:1/-1}
+.js .idea{transform:translateY(14px)}.js .idea.on{transform:none}.idea:hover{box-shadow:0 14px 30px -18px rgba(26,24,22,.35)}
+.idea-top{display:flex;gap:14px;align-items:flex-start}.idea h3{flex:1;min-width:0}
+.gist{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.4;color:var(--ink)}
+.idea-body{display:flex;flex-direction:column;gap:12px;font-size:16px}
+.idea-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.link-btn{background:none;border:0;padding:10px 2px;font:500 14px/1 var(--sans);color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.star{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.6);border:1px solid transparent;border-radius:999px;padding:8px 12px;font:14px/1 var(--sans);color:var(--ink);cursor:pointer;min-height:34px}
+.star[aria-pressed="true"]{background:var(--action);color:#fff}.star svg{width:15px;height:15px}
+@media (max-width:820px){.ideas{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.js .idea{transform:none}}
+</style>
+  <section class="band cream" id="mysli">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="kicker">Главные мысли выпуска</p>
+        <h2>Девять мыслей о том, что происходит во время <em>панической атаки</em> и что с ней делать</h2>
+        <p class="sub">Мысли идут в том порядке, в каком звучат в подкасте. Раскройте карточку, чтобы прочитать подробнее, нажмите на минуту, чтобы послушать этот фрагмент, и сохраните то, к чему захочется вернуться.</p>
+      </div>
+      <div class="ideas" id="ideas"></div>
+    </div>
+  </section>
+
+<style>
+.cyc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.cycle{position:relative;width:100%;max-width:470px;aspect-ratio:1/1;margin-inline:auto}
+.cycle svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cycle .ring{fill:none;stroke:var(--line);stroke-width:1.4;stroke-dasharray:4 6}
+.cycle .flow{fill:none;stroke:var(--text);stroke-width:1.4;stroke-dasharray:16 400;animation:flow 9s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-416}}
+.cycle .hub{position:absolute;inset:30%;border-radius:50%;background:var(--cream);display:grid;place-items:center;text-align:center;padding:12px;font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.8vw,18px);line-height:1.3;color:var(--ink)}
+.node{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 12px 7px 7px;font:14px/1.2 var(--sans);color:var(--text);cursor:pointer;max-width:12em;text-align:left;box-shadow:0 8px 18px -14px rgba(26,24,22,.4);min-height:40px;transition:background .18s,color .18s}
+.node .num{width:26px;height:26px;font-size:13px;border:0;background:var(--mint)}
+.node:nth-of-type(2) .num,.node:nth-of-type(5) .num{background:var(--beige-deep)}.node:nth-of-type(3) .num,.node:nth-of-type(6) .num{background:var(--lav-deep)}
+.node[aria-pressed="true"]{background:var(--action);color:#fff;border-color:var(--action)}
+.node[aria-pressed="true"] .num{background:#fff}
+.cyc-card{background:var(--lav);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:12px;min-height:240px}
+.cyc-card .step{font-size:13px;letter-spacing:.04em;color:var(--muted)}
+.cyc-card .tc{align-self:flex-start}
+.cyc-nav{display:flex;gap:8px;margin-top:auto}
+.breaks-h{margin-top:44px;font-family:var(--serif);font-size:24px;color:var(--ink)}
+.breaks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.brk{border-radius:var(--r);padding:22px 24px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.brk b{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--ink)}
+.brk span{font-size:15px}
+@media (max-width:820px){.cyc-grid,.breaks{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.cycle{aspect-ratio:auto;max-width:none;display:flex;flex-direction:column;gap:8px}.cycle svg,.cycle .hub{display:none}.node{position:static;transform:none;max-width:none;width:100%}}
+</style>
+  <section class="band" id="krug">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="kicker">Как устроена атака</p>
+        <h2>Почему паническая атака <em>возвращается</em> по кругу</h2>
+        <p class="sub">Сама атака длится минуты. Возвращаться ей помогает круг: напряжение копится, тело бьет тревогу, а страх повторения и избегание держат нервную систему в напряжении до следующего раза. Нажмите на любой шаг, чтобы прочитать, что на нем происходит.</p>
+      </div>
+      <div class="cyc-grid">
+        <div class="cycle" id="cycle">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="38"/><circle class="flow" cx="50" cy="50" r="38" pathLength="416"/></svg>
+          <div class="hub" aria-hidden="true">Страх следующей атаки становится топливом для нее</div>
+        </div>
+        <div class="cyc-card" id="cycCard" aria-live="polite"></div>
+      </div>
+      <p class="breaks-h">Где этот круг можно разорвать</p>
+      <div class="breaks">
+        <div class="brk"><b>Тело</b><span>Сон, режим, вода, прогулка 10-15 минут в день. Нервной системе нужно время, чтобы «обнулиться» и сбросить накопленное</span></div>
+        <div class="brk"><b>Навык</b><span>Упражнения на самопомощь, которые тренируют каждый день, пока все спокойно. Тогда в трудную минуту они включаются сами</span></div>
+        <div class="brk"><b>Помощь специалиста</b><span>Психотерапия, а если нужно, лекарства от психиатра. Так работают с корнями атак и со страхом, который их подпитывает</span></div>
+      </div>
+    </div>
+  </section>
+
+<style>
+.myths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.myth{border-radius:var(--r);padding:26px;min-height:212px;display:flex;flex-direction:column;gap:14px;background:var(--bg);border:1px solid var(--line);min-width:0;transition:background .18s,border-color .18s}
+.myth .say{font-family:var(--serif);font-style:italic;font-size:23px;line-height:1.3;color:var(--ink);min-height:2.6em}
+.myth .ans{display:flex;flex-direction:column;gap:10px;font-size:16px}
+.myth .verdict{align-self:flex-start;font-size:13px;letter-spacing:.04em;border-radius:999px;padding:5px 12px;background:var(--mint)}
+.myth.open{background:var(--beige);border-color:var(--beige)}
+.myth .reveal{align-self:flex-start;margin-top:auto}
+.myth .tc{align-self:flex-start}
+@media (max-width:900px){.myths{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.myths{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section class="band cream" id="mify">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="kicker">Проверка страхов</p>
+        <h2>Шесть мифов о панической атаке: <em>что из этого правда</em></h2>
+        <p class="sub">Во время атаки эти мысли кажутся очень убедительными. Сначала попробуйте ответить сами, а потом откройте ответ.</p>
+      </div>
+      <div class="myths" id="myths"></div>
+      <div class="soft-cta">
+        <p>Если страх следующей атаки мешает жить, психолог поможет разобраться, откуда он берется, и вернуть ощущение безопасности</p>
+        <a class="btn" href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 24 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="currentColor"/><circle class="ring" cx="17" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-dasharray="2 2"/></svg>Записаться к психологу</a>
+      </div>
+      <p class="status" id="mythCount" style="margin-top:18px"></p>
+    </div>
+  </section>
+
+<style>
+.deck-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.dots{display:flex;gap:8px;align-items:center}
+.dots button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font:13px/1 var(--sans);color:var(--muted);cursor:pointer;padding:0}
+.dots button.done{background:var(--accent);border-color:var(--accent);color:var(--text)}
+.dots button[aria-current="true"]{border-color:var(--text);color:var(--text)}
+.deck{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px max(var(--gut),calc((100vw - 1128px)/2 + var(--gut))) 26px;scrollbar-width:none;scroll-padding-inline:max(var(--gut),calc((100vw - 1128px)/2 + var(--gut)))}
+.deck::-webkit-scrollbar{display:none}
+.qcard{flex:0 0 min(640px,86vw);min-width:0;scroll-snap-align:start;border-radius:28px;padding:30px 32px 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;align-content:start;position:relative;overflow:hidden}
+.qcard:nth-child(3n+1){background:var(--mint)}.qcard:nth-child(3n+2){background:var(--beige)}.qcard:nth-child(3n){background:var(--lav)}
+.qcard .big{grid-row:span 3;font-family:var(--serif);font-size:clamp(72px,9vw,110px);line-height:.85;color:transparent;-webkit-text-stroke:1.2px var(--ink)}
+.qcard label{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.25;color:var(--ink);padding-top:6px}
+.qcard .hint{font-size:15px;color:var(--muted)}
+.qcard textarea{grid-column:1/-1;margin-top:16px;background:rgba(255,255,255,.75);border-color:transparent;min-height:110px;height:110px}
+.qcard textarea:focus{background:#fff;border-color:var(--text)}
+.qcard .saved{grid-column:1/-1;font-size:13px;color:var(--muted);min-height:1.2em;margin-top:6px}
+.deck-nav{display:flex;gap:10px}
+.deck-nav .btn{padding:11px 16px}
+@media (max-width:600px){.qcard{grid-template-columns:minmax(0,1fr);padding:24px}.qcard .big{grid-row:auto;font-size:64px}}
+</style>
+  <section class="band" id="voprosy">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="kicker">Работа с собой</p>
+        <h2>Шесть вопросов к себе, чтобы лучше понять свои <em>атаки</em></h2>
+        <p class="sub">Листайте карточки и отвечайте в любом порядке. Ответы помогут заметить, что запускает атаки, и с ними проще начать разговор со специалистом.</p>
+        <div class="deck-top">
+          <div class="dots" id="dots" aria-label="Вопросы"></div>
+          <div class="deck-nav"><button class="btn ghost" type="button" id="qPrev" aria-label="Предыдущий вопрос">←</button><button class="btn" type="button" id="qNext">Следующий вопрос →</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="deck" id="deck" aria-label="Вопросы к себе"></div>
+  </section>
+
+<style>
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.ex{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px;height:100%;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ex.wide{grid-column:1/-1}
+.ex-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ex-icon{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
+.ex-icon svg{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.i1{background:var(--mint)}.i2{background:var(--beige)}.i3{background:var(--lav)}.i4{background:var(--accent)}
+.tag{font-size:13px;border-radius:999px;padding:5px 12px;color:var(--ink);background:var(--cream);border:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.steps .num{width:30px;height:30px;border:0;background:var(--lav);font-size:15px}
+.fingers{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:center}
+.hand{display:flex;gap:8px;align-items:flex-end;height:150px;justify-content:center}
+.hand i{display:block;width:26px;border-radius:14px 14px 8px 8px;background:var(--cream);border:1px solid var(--line);transition:background .4s,transform .4s}
+.hand i.done{background:var(--mint-deep);transform:translateY(18px)}
+.hand i.now{background:var(--beige-deep)}
+.fstep{display:flex;flex-direction:column;gap:12px}
+.fstep .big{font-family:var(--serif);font-size:26px;line-height:1.25;color:var(--ink)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap}
+.cbt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-size:14px;font-weight:500;color:var(--ink)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;max-width:520px}
+.day{aspect-ratio:1/1;border-radius:50%;border:1.2px dashed var(--beige-deep);background:var(--bg);font:15px/1 var(--sans);color:var(--text);cursor:pointer;display:grid;place-items:center;min-height:40px;padding:0}
+.day[aria-pressed="true"]{background:var(--action);border:1.2px solid var(--action);color:#fff}
+.aside{background:var(--cream);border-radius:12px;padding:14px 16px;font-size:15px}
+@media (max-width:820px){.ex-grid,.cbt,.fingers{grid-template-columns:minmax(0,1fr)}.hand{height:120px}}
+</style>
+  <section class="band cream" id="praktiki">
+    <div class="wrap">
+      <div class="sechead">
+        <p class="kicker">Практика</p>
+        <h2>Как помочь себе во время атаки и <em>между приступами</em></h2>
+        <p class="sub">Если навыка самопомощи пока нет, во время атаки вспомнить упражнение почти невозможно. Тогда лучшее, что можно сделать, - <mark>дать атаке пройти</mark>: она закончится. А потом подумать о встрече со специалистом. Упражнения ниже начинают работать, когда их тренируют заранее, каждый день, пока все спокойно.</p>
+      </div>
+      <div class="ex-grid">
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i1" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M8 15V6.5a1.5 1.5 0 0 1 3 0V13M11 13V4.5a1.5 1.5 0 0 1 3 0V13M14 13V5.5a1.5 1.5 0 0 1 3 0V14M17 14V8.5a1.5 1.5 0 0 1 3 0V17c0 4-3 7-7 7s-6-2-7.5-5L4 15a1.5 1.5 0 0 1 2.5-1.6L8 15"/></svg></span><span class="tag">Когда тревога только начинается</span></div>
+          <h3>Упражнение «<em>пять пальцев</em>»</h3>
+          <p>Помогает, когда вы чувствуете первые признаки тревоги. Загибайте пальцы и ищите вокруг то, что просит каждый шаг. Мозг умеет держать фокус на одной задаче: пока вы ищете круглое и красное, внимание уходит от тревоги.</p>
+          <div class="fingers">
+            <div class="hand" id="hand" aria-hidden="true"></div>
+            <div class="fstep">
+              <p class="kicker" id="fNum">Шаг 1 из 5</p>
+              <p class="big" id="fText"></p>
+              <p class="status" id="fHint"></p>
+              <div class="fbtns"><button class="btn" type="button" id="fNext">Готово, дальше</button><button class="btn ghost" type="button" id="fReset">Сначала</button></div>
+            </div>
+          </div>
+          <p class="aside">Упражнение можно менять под себя: вспомнить пять любимых песен или пять ярких событий. Подходит все, что вам приятно, тогда нервная система успокаивается быстрее</p>
+          <span class="tcslot" data-t="53:13"></span>
+        </article>
+        <article class="ex wide palm-ex" id="ladon">
+          <div class="palm-text">
+            <div class="ex-head"><span class="ex-icon i2" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M9 22V11a2 2 0 0 1 4 0v-4a2 2 0 0 1 4 0v4a2 2 0 0 1 4 0v8c0 3-2 5-5 5h-3c-2 0-3-1-4-2"/><path d="M5 9c2 2 4 2 6 0" stroke-dasharray="2 2"/></svg></span><span class="tag">Каждый день</span></div>
+            <h3>Обвести ладонь вместе с дыханием</h3>
+            <p>Раскройте ладонь и ведите указательным пальцем другой руки по контуру: вверх по пальцу - вдох, на кончике - короткая пауза, вниз - выдох. Так обведите всю ладонь. Внимание собирается на дыхании и прикосновении, и тело понемногу успокаивается</p>
+            <p class="muted-s">Попробуйте вместе с точкой на рисунке. Если рядом люди, можно просто следить за ней глазами</p>
+            <span class="tcslot" data-t="54:45"></span>
+          </div>
+          <figure class="palm" id="palm">
+      <svg viewBox="0 0 300 390" role="img" aria-labelledby="palmT"><title id="palmT">Открытая ладонь. Точка медленно обводит пальцы: вверх по пальцу - вдох, вниз - выдох</title><g id="palmArt"></g></svg>
+      <div class="pside">
+        <p class="pword" id="pWord" aria-live="polite">Подышим?</p>
+        <div class="pcount" id="pCount" aria-hidden="true"></div>
+        <p class="pmeta" id="pMeta">Ведите пальцем по своей ладони или просто следите за точкой</p>
+        <button class="btn" type="button" id="pBtn">Начать</button>
+        <div class="trow"><span aria-hidden="true">Темп</span><div class="tempo" role="group" aria-label="Темп дыхания, секунд на вдох и выдох" id="tempo"></div></div>
+      </div>
+      <figcaption class="legend"><span><i class="lg in"></i>вверх - вдох</span><span><i class="lg hold"></i>кончик - пауза</span><span><i class="lg out"></i>вниз - выдох</span></figcaption>
+    </figure>
+        </article>
+        <article class="ex">
+          <div class="ex-head"><span class="ex-icon i3" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><circle cx="14" cy="14" r="10"/><circle cx="14" cy="14" r="5" stroke-dasharray="2 2"/></svg></span><span class="tag">Каждый день</span></div>
+          <h3>Дыхание с ладонью на животе</h3>
+          <p>Положите ладонь на живот. На вдохе считайте до пяти и медленно ведите ладонь вверх, на выдохе считайте до пяти и ведите ее вниз. Получается, будто вы гладите себя и дышите. Спокойное дыхание и прикосновение помогают телу выйти из режима тревоги.</p>
+          <span class="tcslot" data-t="56:51"></span>
+        </article>
+        <article class="ex">
+          <div class="ex-head"><span class="ex-icon i4" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M8 24h4l1-6M20 24h-4l-1-6M10 10a4 4 0 1 1 8 0v5h-8z"/></svg></span><span class="tag">Вернуться в тело</span></div>
+          <h3>Простукивание и опора на стопы</h3>
+          <ol class="steps">
+            <li><span class="num">1</span><span>Мягко простучите себя ладонями: грудь, руки, ноги, спину, где достаете. Без силы, просто чтобы почувствовать тело</span></li>
+            <li><span class="num">2</span><span>Поставьте стопы на пол и сильно надавите обеими. Задержитесь и расслабьтесь</span></li>
+            <li><span class="num">3</span><span>Надавите правой стопой, расслабьте. Потом левой. За столом то же самое можно делать локтями</span></li>
+          </ol>
+          <span class="tcslot" data-t="58:43"></span>
+        </article>
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i1" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M4 20c4 0 4-6 8-6s4 6 8 6 4-6 4-6"/><circle cx="8" cy="8" r="3"/></svg></span><span class="tag">Основа</span></div>
+          <h3>Сон и движение</h3>
+          <p>Во сне нервная система перерабатывает прожитый день. Когда сон рваный, напряжение копится, и атака может случиться от любой мелочи. Поэтому режим сна, вода, нормальное питание и хотя бы 10-15 минут прогулки в день - часть лечения. Еще помогают упражнения на нервно-мышечную релаксацию: они снимают напряжение с мышц.</p>
+          <span class="tcslot" data-t="1:01:44"></span>
+        </article>
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i2" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><path d="M5 5h18v18H5zM5 11h18M11 11v12"/></svg></span><span class="tag">Разобрать мысли</span></div>
+          <h3>Табличка мыслей: что я думаю, когда <em>накрывает</em></h3>
+          <p>Большая часть мыслей перед атакой и во время нее усиливает тревогу: «сяду в автобус, и мне станет плохо», «упаду, и никто не поможет». Попробуйте после атаки или в спокойную минуту разложить ее по полям. Такую табличку удобно разбирать вместе с психологом.</p>
+          <div class="cbt">
+            <div class="field"><label for="c-sit">Где и когда это было</label><textarea id="c-sit" data-ex="sit" placeholder="Например: утром в автобусе, давка"></textarea></div>
+            <div class="field"><label for="c-body">Что было в теле</label><textarea id="c-body" data-ex="body" placeholder="Сердце колотилось, похолодели руки"></textarea></div>
+            <div class="field"><label for="c-thought">Какая мысль пришла</label><textarea id="c-thought" data-ex="thought" placeholder="«Сейчас упаду, и никто не поможет»"></textarea></div>
+            <div class="field"><label for="c-emo">Какие были чувства</label><textarea id="c-emo" data-ex="emo" placeholder="Страх, стыд, растерянность"></textarea></div>
+          </div>
+          <div class="field"><label for="c-alt">Что я могу сказать себе в ответ</label><textarea id="c-alt" data-ex="alt" placeholder="«Это атака, она пройдет за несколько минут. Вокруг люди, и мне помогут»"></textarea></div>
+          <span class="tcslot" data-t="59:58"></span>
+        </article>
+        <article class="ex wide">
+          <div class="ex-head"><span class="ex-icon i3" aria-hidden="true"><svg viewBox="0 0 28 28" width="28" height="28"><rect x="4" y="6" width="20" height="18" rx="3"/><path d="M4 11h20M9 4v4M19 4v4M9 16l3 3 6-6"/></svg></span><span class="tag">Неделя практики</span></div>
+          <h3>Одно упражнение в день, пока <em>все спокойно</em></h3>
+          <p>Выберите одно упражнение и делайте его по 3-5 минут каждый день. Отмечайте дни, когда получилось. Если пропустили, просто продолжайте со следующего.</p>
+          <div class="week" id="week"></div>
+          <p class="status" id="weekMsg"></p>
+        </article>
+      </div>
+      <div class="soft-cta">
+        <p>Когда упражнения помогают лишь отчасти, а атаки повторяются, стоит подключить психолога: вместе вы найдете, что их запускает, и подберете способы, которые работают именно для вас</p>
+        <a class="btn" href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 24 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="currentColor"/><circle class="ring" cx="17" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-dasharray="2 2"/></svg>Записаться к психологу</a>
+      </div>
+    </div>
+  </section>
+
+<style>
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.quote blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(28px,4vw,42px);line-height:1.2;color:var(--ink)}
+.quote blockquote::before{content:"«";display:block;font-size:2.4em;line-height:1;height:.82em;color:var(--mint-deep)}
+.quote .src{margin-top:16px;font-size:14px;color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+@media (max-width:820px){.quote{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section class="band">
+    <div class="wrap quote">
+      <div>
+        <blockquote>Если у меня есть навык, а не просто знание, в трудную минуту он включается сам</blockquote>
+        <p class="src">Психолог Дана, подкаст InTreatment</p>
+      </div>
+      <div class="stack">
+        <h3>Почему знать упражнение <em>недостаточно</em></h3>
+        <p>Во время атаки часть мозга, отвечающая за логику, на время отключается, и все, что лежит в голове как знание, вылетает. Навык работает иначе. Если упражнение повторять каждый день, в трудную минуту оно <mark>включается само</mark>, как по протоптанной дорожке. Поэтому самопомощь тренируют заранее, а не в момент приступа.</p>
+        <span class="tcslot" data-t="1:03:37"></span>
+      </div>
+    </div>
+  </section>
+
+<style>
+.notes-box{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:24px;white-space:pre-wrap;font-size:15px;line-height:1.65;min-height:120px;overflow-wrap:anywhere}
+.notes-box.empty{color:var(--muted)}
+.btn.warn.armed{background:#9F352D;border-color:#9F352D;color:#FFFFFF}
+#copyFallback{min-height:160px;margin-top:12px}
+</style>
+  <section class="band cream" id="zapisi">
+    <div class="wrap narrow">
+      <div class="sechead">
+        <p class="kicker">Только для вас</p>
+        <h2>Ваши <em>записи</em></h2>
+        <p class="sub">Здесь собирается все, что вы отметили и написали на этой странице. Записи хранятся только в этом браузере, поэтому, чтобы сохранить их надолго, скопируйте их в заметки.</p>
+      </div>
+      <div class="notes-box empty" id="notes">Пока здесь пусто. Сохраните мысль или ответьте на любой вопрос, и запись появится здесь</div>
+      <div class="actions" style="margin-top:18px">
+        <button class="btn" type="button" id="copyBtn">Скопировать записи</button>
+        <button class="btn ghost warn" type="button" id="clearBtn">Очистить все</button>
+      </div>
+      <p class="status" id="status" aria-live="polite"></p>
+      <textarea id="copyFallback" readonly hidden aria-label="Текст записей для копирования"></textarea>
+    </div>
+  </section>
+
+<style>
+.cta{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.cta-text{display:flex;flex-direction:column;gap:16px}
+.cta-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.cta-list li{display:flex;gap:12px;align-items:flex-start;font-size:17px}
+.cta-list li::before{content:"";flex:0 0 auto;width:7px;height:7px;border-radius:50%;margin-top:11px;background:var(--text)}
+.path{background:var(--beige);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px}
+.path-title{font-family:var(--serif);font-size:22px;color:var(--ink)}
+.path ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.go-bot{align-self:stretch}
+.small-links{display:flex;flex-wrap:wrap;gap:18px;font-size:15px}
+footer{padding-block:36px 110px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:820px){.cta{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section class="band" id="zapis">
+    <div class="wrap cta">
+      <div class="cta-text">
+        <p class="kicker">Психологический центр InTreatment</p>
+        <h2>Если вы столкнулись с <em>панической атакой</em></h2>
+        <p class="lead">Обратитесь к психологам InTreatment. Они помогут, если:</p>
+        <ul class="cta-list">
+          <li>панические атаки повторяются, и вы живете в ожидании следующей</li>
+          <li>из-за страха вы начали избегать транспорта, магазинов, поездок или боитесь выходить из дома в одиночку</li>
+          <li>атака случилась впервые, врачи ничего не нашли, и непонятно, что с вами было</li>
+        </ul>
+        <p>На консультации психолог поможет разобраться, что запускает панические атаки, научит помогать себе и вместе с вами <mark>вернет спокойствие в повседневную жизнь</mark>. Если понадобится, подскажет, когда стоит подключить психиатра.</p>
+      </div>
+      <div class="path">
+        <p class="path-title">Как записаться на консультацию</p>
+        <ol>
+          <li>Зайдите в <a href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener">бот InTreatment</a></li>
+          <li>Выберите раздел «Нет смысла, неудовлетворенность, усталость» и найдите ситуацию, похожую на вашу</li>
+        </ol>
+        <p>Можно и сразу написать в чат, что вы хотите записаться к психологу. Дежурный психолог поможет с записью</p>
+        <a class="btn go-bot" href="https://t.me/Intreatmentpsy_bot" target="_blank" rel="noopener"><svg class="mark" viewBox="0 0 24 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="currentColor"/><circle class="ring" cx="17" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-dasharray="2 2"/></svg>Записаться к психологу</a>
+        <div class="small-links">
+          <a href="https://t.me/voprosy" target="_blank" rel="noopener">Задать вопрос анонимно</a>
+          <a href="https://intreatment.online" target="_blank" rel="noopener">Сайт центра</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Конспект подкаста психологического центра InTreatment</div></footer>
+
+<style>
+.player{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;width:min(640px,calc(100vw - 24px));background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -20px rgba(26,24,22,.45);padding:10px 14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.player .play{width:40px;height:40px;border-radius:50%;border:0;background:var(--action);color:#fff;display:grid;place-items:center;cursor:pointer;grid-row:span 2}
+.player .play svg{width:14px;height:14px}
+.player .ttl{font-size:14px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player .time{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.player input[type=range]{grid-column:2/4;width:100%;height:20px;margin:0;accent-color:var(--action)}
+.player .x{position:absolute;top:-10px;right:-10px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;font:14px/1 var(--sans);color:var(--muted)}
+</style>
+<div class="player" id="player" hidden>
+  <button class="play" type="button" id="plBtn" aria-label="Воспроизвести"></button>
+  <span class="ttl">Подкаст InTreatment: панические атаки</span>
+  <span class="time" id="plTime">00:00</span>
+  <input type="range" id="plSeek" min="0" max="100" step="1" value="0" aria-label="Перемотка выпуска">
+  <button class="x" type="button" id="plClose" aria-label="Скрыть плеер">✕</button>
+</div>
+<audio id="ep" preload="none"></audio>
+
+<script>
+{
+  // Аудио выпуска. Укажите адрес MP3, и минуты в карточках начнут включать выпуск с нужного места.
+  // На сайте можно вместо этого задать window.konspektSeek = function(seconds){...} и связать минуты со своим плеером.
+  const AUDIO_SRC = "episode.mp3";
+  // Если вставить ссылку на пост с выпуском в Telegram и включить TG_CHIPS, минуты будут открывать выпуск в Telegram с нужной секунды.
+  const TG_CHIPS = false;
+  const VK_URL = "", TG_URL = "";
+  const KEY = "intreatment-konspekt-panika-v1";
+  const TITLE = "Панические атаки. Мои записи";
+
+  const IDEAS = [
+    {t:"Во время атаки тело ведет себя так, будто жизнь в опасности", g:"Опасности нет, а ощущения настоящие", tc:"02:34",
+     b:["Человек едет в автобусе, и вдруг ему не хватает воздуха, учащается сердцебиение, холодеют руки, пересыхает во рту. Кажется, что он сейчас задохнется. Через несколько минут все проходит, и он <mark>как ни в чем не бывало</mark>.",
+        "Внутри в этот момент живет очень ясное ощущение: я сейчас умру. Со стороны можно подумать, что человек просто сильно испугался. Сам он переживает угрозу жизни.",
+        "Если с этими реакциями ничего не делать, атаки обычно возвращаются, и с каждым разом страх закрепляется в нервной системе сильнее."]},
+    {t:"Что делает мозг, когда накрывает паника", g:"Сигнализация срабатывает на полную, а логика на время отключается", tc:"08:03",
+     b:["Первой срабатывает амигдала, внутренняя система сигнализации. Она сообщает: опасность, угроза жизни. Нервная система возбуждается, потому что ее задача - <mark>выжить любой ценой</mark>.",
+        "Дальше поднимаются страх и тревога, а префронтальная кора, которая отвечает за логику, на время «выходит из чата». Человек в этот момент не может рассуждать. Ему не хватает воздуха, он начинает дышать чаще, может подскочить давление.",
+        "Это неконтролируемый процесс. Поэтому важно учить нервную систему реагировать иначе: работать с напряжением, страхами и тревогой заранее."]},
+    {t:"Встряска не лечит атаки", g:"Гвозди, прорубь и тарзанка - дополнительный стресс", tc:"10:00",
+     b:["Многие верят: постоял на гвоздях, прыгнул через костер, окунулся в прорубь, и все прошло. Иногда после такой встряски правда становится легче: <mark>накопленное напряжение сбрасывается</mark>, и организм выдыхает.",
+        "Расслабляться нервная система от этого не учится, и напряжение снова начинает копиться. А если она и так на пределе, лишний стресс может сам запустить атаки. В практике психологов встречаются и такие истории."]},
+    {t:"У атаки всегда есть причина, даже если ее не видно", g:"Атака не возникает на ровном месте", tc:"14:40",
+     b:["Многие пишут психологу: атака случилась внезапно. На деле у нее всегда есть предпосылки. Иногда это <mark>особенности нервной системы</mark>: тревожность и повышенная возбудимость с детства, например если человек рос рядом с тревожными родителями.",
+        "Часто причина в жизненной истории: хронический стресс, тяжелый опыт, неблагоприятное детство. Реже атаки появляются на фоне хронических болезней.",
+        "Организм справляется до определенного момента. Потом привычные способы держаться перестают работать, или какое-то событие задевает старый тяжелый опыт, и <mark>напряжение прорывается атакой</mark>."]},
+    {t:"Для тела атака - сброс напряжения, для психики - угроза", g:"После атаки телу легче, а тревога растет", tc:"16:26",
+     b:["Напряжение копится, и атака срабатывает как выбитые пробки: щелчок, свет погас, напряжение сброшено. Телу после приступа действительно становится легче.",
+        "Психика переживает это иначе: она запоминает <mark>угрозу жизни</mark>. Тревоги и так было много, а теперь к ней добавляется ожидание новой угрозы, и страх растет с каждым разом.",
+        "Поэтому на атаку нельзя закрывать глаза. Это серьезный сигнал организма, что что-то не так, и с ним стоит идти к специалисту."]},
+    {t:"С атаками работают специалисты, и это курс", g:"За пару сессий атаки не уходят", tc:"20:18",
+     b:["Справляться в одиночку, через силу и «волшебные» практики, обычно не получается. Идти стоит к специалисту, который понимает, о чем речь.",
+        "Психиатр при необходимости назначает лекарства. Они успокаивают нервную систему, и появляется <mark>«окно спокойствия»</mark>: в нем вместе с психологом можно разбираться, что запускает атаки и как себе помогать.",
+        "Быстрые методы могут снять острый симптом. Корни при этом остаются, как у травы, которую срезали, но не выдернули. Поэтому работа с атаками - это курс, где смотрят вглубь."]},
+    {t:"Сон - главное «обнуление» для нервной системы", g:"Когда сна мало, напряжению некуда уйти", tc:"24:46",
+     b:["На нас давит внешний стресс: новости, цены, неопределенность. И есть внутренний, когда в голове круглые сутки крутится пластинка: я не доделал, я плохо стараюсь, я виноват. Психологи называют это <mark>руминациями</mark>. От внешнего можно уехать в лес, от внутреннего не уедешь.",
+        "Во сне нервная система перерабатывает прожитый день. Когда сон рваный, а вечера уходят на экран телефона, этой перезагрузки нет. Напряжение копится, и в какой-то момент хватает одного взгляда или слова.",
+        "Сон, режим, вода, питание кажутся слишком простыми. Это <mark>базовые законы тела</mark>, и с ними спорить бесполезно."]},
+    {t:"Избегание делает страх сильнее", g:"Страх привязывается к месту, а напряжение остается", tc:"36:45",
+     b:["Если атака случилась в автобусе, психика связывает ее с автобусом. Одна клиентка рассказывала: в такси мне хорошо, в автобусе плохо. Когда стали разбираться, оказалось, что дело в чужих людях слишком близко: тело <mark>считывало это как опасность</mark> из-за старого тяжелого опыта.",
+        "Если просто перестать ездить в автобусе, напряжение никуда не денется. Атака случится в магазине или в другом месте, и страхов станет больше. Чем больше обходишь, тем выше <mark>заборы в собственной голове</mark>, за которые потом трудно выйти.",
+        "Поехать назло тоже обычно не помогает: организм найдет способ опоздать на рейс или заболеть. Разбираться с причиной надежнее."]},
+    {t:"Самопомощь - навык, его тренируют заранее", g:"В момент атаки помогает только то, что уже отработано", tc:"50:14",
+     b:["Если навыка самопомощи пока нет, во время атаки не вспомнишь ни о дыхании, ни о счете. Тогда честнее всего <mark>просто дать атаке пройти</mark>, а потом подумать о специалисте.",
+        "Когда навык есть, он срабатывает сам. Один клиент клал ладонь на грудь, переводил туда внимание и повторял: «Я с этим справлюсь». Дыхание замедлялось, и паника останавливалась.",
+        "Одно упражнение, сделанное однажды, со временем забывается. Поэтому практику повторяют <mark>каждый день</mark>, пока все спокойно."]}
+  ];
+
+  const CYCLE = [
+    ["Напряжение копится","Хронический стресс, недосып, мысли, которые крутятся круглые сутки, старый тяжелый опыт. Нервной системе негде «обнулиться», и какое-то время она просто держится","24:46"],
+    ["Последняя капля","Давка в автобусе, чей-то взгляд, трудный разговор или укол в груди. Со стороны кажется, что атака случилась на ровном месте","14:40"],
+    ["Сигнал тревоги","Амигдала решает: опасность, угроза жизни. Тело готовится выживать, а логика на время «выходит из чата»","08:03"],
+    ["Тело в панике","Сердце колотится, не хватает воздуха, холодеют руки, сохнет во рту. Через несколько минут приступ проходит","02:34"],
+    ["Страх повторения","Телу после атаки легче, а психика запомнила угрозу жизни. Человек начинает прислушиваться к сердцу и дыханию, и любое ощущение пугает","34:16"],
+    ["Избегание","Чтобы атака не повторилась, человек обходит автобус, магазин, прогулки в одиночку. Тревога от этого не уходит: она держит нервную систему в напряжении, и круг начинается снова","36:45"]
+  ];
+
+  const MYTHS = [
+    {s:"«Я сейчас умру»", v:"Миф", a:["Атака переживается как угроза жизни, и в этот момент очень трудно в это не поверить. При этом умереть от панической атаки нельзя. Это кратковременная реакция тела, она проходит сама за несколько минут"], tc:"41:39"},
+    {s:"«У меня остановится сердце»", v:"Миф", a:["Если сердце здорово, атака ему не опасна. Так же часто сердце бьется на лестнице с сумками, в спортзале или когда бежишь за ребенком, и никто от этого не умирает","Если приступ случился впервые, покажитесь врачу и проверьте сердце. Это разумный первый шаг"], tc:"42:23"},
+    {s:"«Я задохнусь»", v:"Миф", a:["Кажется, что воздуха не хватает, и человек начинает дышать чаще. Задохнуться от этого нельзя: дыхание продолжает работать. Если у вас есть болезни легких, особенности стоит обсудить с врачом"], tc:"43:56"},
+    {s:"«Я сойду с ума»", v:"Миф", a:["От атаки с ума не сходят. Если атаки повторяются годами и с ними ничего не делать, тревога может разрастаться и тянуть за собой другие трудности, например депрессию. Поэтому повторяющиеся атаки - повод обратиться к специалисту"], tc:"44:34"},
+    {s:"«Я упаду в обморок»", v:"Бывает редко", a:["Обмороки при панической атаке случаются нечасто. Гораздо чаще от частого дыхания сужается поле зрения, и кажется, что «отъезжаешь». Это неприятно и проходит","Даже если вам станет плохо на улице или в магазине, вокруг будут люди, и они помогут"], tc:"48:39"},
+    {s:"«Атаки появляются без причины»", v:"Миф", a:["У атаки всегда есть причина: особенности нервной системы, накопленный стресс, недосып, старый тяжелый опыт. Ее не всегда видно сразу, и именно ее помогает найти работа со специалистом"], tc:"14:40"}
+  ];
+
+  const QS = [
+    {q:"Когда случилась моя первая атака и что происходило в жизни за несколько месяцев до нее?", h:"Нагрузка на работе, переезд, болезнь близких, разрыв, долгий стресс?"},
+    {q:"Что я замечаю в теле перед атакой?", h:"Какие первые признаки подсказывают, что она приближается?"},
+    {q:"Какие мысли приходят ко мне во время атаки?", h:"Что я говорю себе в эту минуту?"},
+    {q:"От чего я отказываюсь, чтобы атака не повторилась?", h:"Места, дела, встречи, поездки"},
+    {q:"Как я сплю последние недели и когда по-настоящему отдыхаю?", h:"Сколько часов сна, есть ли время без телефона и новостей?"},
+    {q:"Что мешает мне обратиться к специалисту?", h:"Стыд, страх лекарств, надежда справиться самостоятельно, деньги, время?"}
+  ];
+
+  const FINGERS = [
+    ["Найдите вокруг пять круглых предметов","Часы, кружка, пуговица, лампа"],
+    ["Найдите четыре предмета одного цвета","Например, четыре красных или четыре зеленых"],
+    ["Найдите три вещи, которые вам нравятся","В комнате, на улице, на себе"],
+    ["Назовите два звука, которые слышите сейчас","Шум машин, голоса, гул холодильника"],
+    ["Сделайте одно движение","Потянитесь, сожмите и разожмите кулак, поведите плечами"]
+  ];
+  const EX_LABELS = {sit:"Где и когда", body:"В теле", thought:"Мысль", emo:"Чувства", alt:"Что я могу сказать себе"};
+
+  const fresh = () => ({stars:{}, myths:{}, q:{}, ex:{}, week:{}, tempo:4});
+  let S = fresh();
+  try { const raw = localStorage.getItem(KEY); if (raw) { const p = JSON.parse(raw); for (const k in S) if (p && p[k] != null) S[k] = p[k]; } } catch (e) {}
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} renderNotes(); }
+  function el(tag, attrs, text){ const n = document.createElement(tag); if (attrs) for (const a in attrs) { if (a === "class") n.className = attrs[a]; else n.setAttribute(a, attrs[a]); } if (text != null) n.textContent = text; return n; }
+  const SVGNS = "http://www.w3.org/2000/svg";
+  function sv(tag, attrs){ const n = document.createElementNS(SVGNS, tag); for (const a in attrs) n.setAttribute(a, attrs[a]); return n; }
+  const STAR_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.7z"/></svg>';
+  const PLAY = '<svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M1 0.5v9l8-4.5z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 10 10" aria-hidden="true"><path fill="currentColor" d="M1.5 0.5h2.5v9H1.5zM6 0.5h2.5v9H6z"/></svg>';
+  [["listenVk", VK_URL], ["listenTg", TG_URL]].forEach(p => { if (p[1]) { const b = document.getElementById(p[0]); b.href = p[1]; b.hidden = false; } });
+  const io = ("IntersectionObserver" in window) ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), {threshold:0.35}) : null;
+  function watch(n){ if (io) io.observe(n); else n.classList.add("on"); }
+  function autosize(t){ if (!t.value) { t.style.height = ""; return; } t.style.height = "auto"; t.style.height = Math.max(72, t.scrollHeight + 2) + "px"; }
+  const toSec = s => s.split(":").reduce((a, x) => a * 60 + Number(x), 0);
+  const fmt = s => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; const mm = (h && m < 10 ? "0" : "") + m; return (h ? h + ":" : "") + (h ? mm : (m < 10 ? "0" + m : m)) + ":" + (r < 10 ? "0" : "") + r; };
+
+  // плеер и кликабельные минуты
+  const audio = document.getElementById("ep"), player = document.getElementById("player"), plBtn = document.getElementById("plBtn"), plTime = document.getElementById("plTime"), plSeek = document.getElementById("plSeek");
+  const canPlay = () => !!AUDIO_SRC || typeof window.konspektSeek === "function";
+  let lastChip = null;
+  function seek(t, chip){
+    if (typeof window.konspektSeek === "function" && !AUDIO_SRC) { window.konspektSeek(t); return; }
+    if (!AUDIO_SRC) return;
+    if (!audio.src) { audio.src = AUDIO_SRC; audio.preload = "metadata"; }
+    player.hidden = false;
+    const go = () => { try { audio.currentTime = t; } catch (e) {} const p = audio.play(); if (p && p.catch) p.catch(() => {}); };
+    if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, {once:true});
+    if (lastChip) lastChip.classList.remove("playing"); if (chip) { chip.classList.add("playing"); lastChip = chip; }
+  }
+  function chip(tc){
+    if (TG_CHIPS && TG_URL) { const a = el("a", {class:"tc", href:TG_URL + (TG_URL.indexOf("?") < 0 ? "?" : "&") + "t=" + toSec(tc), target:"_blank", rel:"noopener", "aria-label":"Слушать в Telegram с " + tc}); a.innerHTML = "<i>" + PLAY + "</i>"; a.appendChild(document.createTextNode(tc)); a.style.textDecoration = "none"; return a; }
+    if (!canPlay()) return el("span", {class:"tc static"}, "в выпуске с " + tc);
+    const b = el("button", {type:"button", class:"tc", "aria-label":"Слушать выпуск с " + tc});
+    b.innerHTML = "<i>" + PLAY + "</i>"; b.appendChild(document.createTextNode(tc));
+    b.addEventListener("click", () => seek(toSec(tc), b));
+    return b;
+  }
+  document.querySelectorAll(".tcslot").forEach(s => { const c = chip(s.getAttribute("data-t")); s.replaceWith(c); c.style.alignSelf = "flex-start"; });
+  plBtn.innerHTML = PLAY;
+  plBtn.addEventListener("click", () => { if (!audio.src) { audio.src = AUDIO_SRC; } if (audio.paused) { const p = audio.play(); if (p && p.catch) p.catch(() => {}); } else audio.pause(); });
+  audio.addEventListener("play", () => { plBtn.innerHTML = PAUSE; plBtn.setAttribute("aria-label", "Пауза"); });
+  audio.addEventListener("pause", () => { plBtn.innerHTML = PLAY; plBtn.setAttribute("aria-label", "Воспроизвести"); });
+  audio.addEventListener("timeupdate", () => { plTime.textContent = fmt(audio.currentTime) + (audio.duration ? " / " + fmt(audio.duration) : ""); if (audio.duration) plSeek.value = String(audio.currentTime / audio.duration * 100); });
+  plSeek.addEventListener("input", () => { if (audio.duration) audio.currentTime = plSeek.value / 100 * audio.duration; });
+  document.getElementById("plClose").addEventListener("click", () => { audio.pause(); player.hidden = true; });
+
+  // ладонь: дыхание по контуру пальцев
+  const art = document.getElementById("palmArt"), palm = document.getElementById("palm");
+  const DX = 20;
+  const F = [{x:90,y:258,a:-40,l:90,w:33},{x:112,y:190,a:-9,l:118,w:30},{x:147,y:180,a:-2,l:138,w:31},{x:182,y:183,a:5,l:128,w:30},{x:214,y:196,a:13,l:100,w:26}];
+  const P = p => (p[0] + DX).toFixed(1) + " " + p[1].toFixed(1);
+  const G = F.map(f => { const r = f.w / 2, a = f.a * Math.PI / 180, d = [Math.sin(a), -Math.cos(a)], L = [-Math.cos(a), -Math.sin(a)];
+    const bl = [f.x + L[0] * r, f.y + L[1] * r], br = [f.x - L[0] * r, f.y - L[1] * r], k = f.l - r;
+    return {r, bl, br, tl:[bl[0] + d[0] * k, bl[1] + d[1] * k], tr:[br[0] + d[0] * k, br[1] + d[1] * k]}; });
+  const CTRL = [[108,226],[129,197],[164.5,193],[198.5,201]];
+  const wristL = [108,370], wristR = [212,370];
+  let outline = "M" + P(wristL) + " C" + P([100,332]) + " " + P([78,300]) + " " + P(G[0].bl);
+  G.forEach((g, i) => { outline += " L" + P(g.tl) + " A" + g.r + " " + g.r + " 0 0 1 " + P(g.tr) + " L" + P(g.br); if (i < 4) outline += " Q" + P(CTRL[i]) + " " + P(G[i + 1].bl); });
+  outline += " C" + P([242,240]) + " " + P([238,330]) + " " + P(wristR) + " Q" + P([160,378]) + " " + P(wristL) + " Z";
+    art.appendChild(sv("path", {class:"fill", d:outline}));
+  art.appendChild(sv("path", {class:"edge", d:outline}));
+  const SEGS = [];
+  G.forEach((g, i) => {
+    SEGS.push({k:"in", f:i, d:"M" + P(g.bl) + " L" + P(g.tl)});
+    SEGS.push({k:"hold", f:i, d:"M" + P(g.tl) + " A" + g.r + " " + g.r + " 0 0 1 " + P(g.tr)});
+    SEGS.push({k:"out", f:i, d:"M" + P(g.tr) + " L" + P(g.br)});
+    if (i < 4) SEGS.push({k:"gap", f:i, d:"M" + P(g.br) + " Q" + P(CTRL[i]) + " " + P(G[i + 1].bl)});
+  });
+  SEGS.forEach(s => { s.el = sv("path", {class:"seg " + s.k, d:s.d, pathLength:"1"}); art.appendChild(s.el); s.len = s.el.getTotalLength(); });
+  const halo = sv("circle", {class:"halo", r:"10"}), tip = sv("circle", {class:"tip", r:"6"});
+  art.appendChild(halo); art.appendChild(tip);
+  const NAMES = ["Большой палец","Указательный палец","Средний палец","Безымянный палец","Мизинец"];
+  const pWord = document.getElementById("pWord"), pMeta = document.getElementById("pMeta"), pBtn = document.getElementById("pBtn"), pCount = document.getElementById("pCount");
+  let dots = [];
+  function durOf(s){ const T = S.tempo; return s.k === "in" || s.k === "out" ? T : s.k === "hold" ? 1.2 : 0.7; }
+  function buildCount(){ pCount.innerHTML = ""; dots = []; for (let i = 0; i < S.tempo; i++) { const d = el("i"); pCount.appendChild(d); dots.push(d); } }
+  buildCount();
+  function placeDot(seg, p){ const pt = seg.el.getPointAtLength(p * seg.len); tip.setAttribute("cx", pt.x); tip.setAttribute("cy", pt.y); halo.setAttribute("cx", pt.x); halo.setAttribute("cy", pt.y); }
+  placeDot(SEGS[0], 0);
+  let running = false, elapsed = 0, lastTs = 0, raf = 0, laps = 0;
+  function frame(ts){
+    if (!running) return;
+    elapsed += (ts - lastTs) / 1000; lastTs = ts;
+    let total = SEGS.reduce((a, s) => a + durOf(s), 0);
+    if (elapsed >= total) { elapsed -= total; laps++; SEGS.forEach(s => { s.el.style.strokeDashoffset = "1"; s.el.style.opacity = "0"; }); }
+    let t = elapsed, idx = 0;
+    while (idx < SEGS.length && t >= durOf(SEGS[idx])) { t -= durOf(SEGS[idx]); idx++; }
+    if (idx >= SEGS.length) idx = SEGS.length - 1;
+    const seg = SEGS[idx], dur = durOf(seg), p = Math.min(1, t / dur);
+    SEGS.forEach((s, j) => { s.el.style.strokeDashoffset = j < idx ? "0" : j === idx ? String(1 - p) : "1"; s.el.style.opacity = j <= idx ? "1" : "0"; });
+    placeDot(seg, p);
+    const word = seg.k === "in" ? "Вдох" : seg.k === "out" ? "Выдох" : seg.k === "hold" ? "Пауза" : "Дальше";
+    if (pWord.textContent !== word) pWord.textContent = word;
+    const n = (seg.k === "in" || seg.k === "out") ? Math.min(S.tempo, Math.floor(p * S.tempo) + 1) : (seg.k === "hold" ? S.tempo : 0);
+    dots.forEach((d, k) => d.classList.toggle("on", k < n));
+    const meta = NAMES[seg.f] + (laps ? " · круг " + (laps + 1) : ""); if (pMeta.textContent !== meta) pMeta.textContent = meta;
+    raf = requestAnimationFrame(frame);
+  }
+  function start(){ running = true; palm.classList.add("on"); pBtn.textContent = "Пауза"; lastTs = performance.now(); raf = requestAnimationFrame(frame); }
+  function stop(){ running = false; cancelAnimationFrame(raf); palm.classList.remove("on"); pBtn.textContent = "Продолжить"; pWord.textContent = "Пауза"; }
+  pBtn.addEventListener("click", () => running ? stop() : start());
+  art.parentNode.addEventListener("click", () => running ? stop() : start());
+  const tempoBox = document.getElementById("tempo");
+  [[3,"Быстрее"],[4,"Спокойно"],[5,"Медленно"]].forEach(([v, name]) => {
+    const b = el("button", {type:"button", title:name, "aria-pressed":S.tempo === v ? "true" : "false"}, v + " с");
+    b.addEventListener("click", () => { S.tempo = v; [...tempoBox.children].forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); buildCount(); save(); });
+    tempoBox.appendChild(b);
+  });
+
+  // главные мысли
+  const ideasBox = document.getElementById("ideas");
+  IDEAS.forEach((it, i) => {
+    const card = el("article", {class:"idea"});
+    const top = el("div", {class:"idea-top"});
+    top.appendChild(el("span", {class:"num", "aria-hidden":"true"}, String(i + 1)));
+    top.appendChild(el("h3", null, it.t));
+    card.appendChild(top);
+    card.appendChild(el("p", {class:"gist"}, it.g));
+    const body = el("div", {class:"idea-body", id:"idea-body-" + i}); body.hidden = true;
+    it.b.forEach(par => { const pe = el("p"); pe.innerHTML = par; body.appendChild(pe); });
+    card.appendChild(body);
+    const foot = el("div", {class:"idea-foot"});
+    const more = el("button", {class:"link-btn", type:"button", "aria-expanded":"false", "aria-controls":"idea-body-" + i}, "Читать подробнее");
+    more.addEventListener("click", () => { const open = body.hidden; body.hidden = !open; more.setAttribute("aria-expanded", String(open)); more.textContent = open ? "Свернуть" : "Читать подробнее"; if (open) body.querySelectorAll("mark").forEach(watch); });
+    foot.appendChild(more);
+    foot.appendChild(chip(it.tc));
+    const star = el("button", {class:"star", type:"button", "aria-pressed":S.stars[i] ? "true" : "false"});
+    star.innerHTML = STAR_SVG + "<span>" + (S.stars[i] ? "Сохранено" : "Сохранить") + "</span>";
+    star.addEventListener("click", () => { S.stars[i] = !S.stars[i]; if (!S.stars[i]) delete S.stars[i]; star.setAttribute("aria-pressed", S.stars[i] ? "true" : "false"); star.querySelector("span").textContent = S.stars[i] ? "Сохранено" : "Сохранить"; save(); });
+    foot.appendChild(star);
+    card.appendChild(foot);
+    ideasBox.appendChild(card);
+  });
+
+  // круг атаки
+  const POS = [[50,12],[82.9,31],[82.9,69],[50,88],[17.1,69],[17.1,31]];
+  const cyc = document.getElementById("cycle"), cycCard = document.getElementById("cycCard"), nodes = [];
+  CYCLE.forEach((c, i) => {
+    const b = el("button", {type:"button", class:"node", "aria-pressed":"false", style:"left:" + POS[i][0] + "%;top:" + POS[i][1] + "%"});
+    b.appendChild(el("span", {class:"num", "aria-hidden":"true"}, String(i + 1)));
+    b.appendChild(el("span", null, c[0]));
+    b.addEventListener("click", () => showStep(i));
+    cyc.appendChild(b); nodes.push(b);
+  });
+  function showStep(i){
+    nodes.forEach((n, k) => n.setAttribute("aria-pressed", k === i ? "true" : "false"));
+    cycCard.innerHTML = "";
+    cycCard.appendChild(el("p", {class:"step"}, "Шаг " + (i + 1) + " из " + CYCLE.length));
+    cycCard.appendChild(el("h3", null, CYCLE[i][0]));
+    cycCard.appendChild(el("p", null, CYCLE[i][1]));
+    const c = chip(CYCLE[i][2]); c.classList.add("tc"); cycCard.appendChild(c);
+    const nav = el("div", {class:"cyc-nav"});
+    const nx = el("button", {class:"btn", type:"button"}, i === CYCLE.length - 1 ? "И снова к шагу 1" : "Следующий шаг");
+    nx.addEventListener("click", () => showStep((i + 1) % CYCLE.length));
+    nav.appendChild(nx); cycCard.appendChild(nav);
+  }
+  showStep(0);
+
+  // мифы: каждая карточка раскрывается сама по себе
+  const mBox = document.getElementById("myths"), mCount = document.getElementById("mythCount");
+  function updMyth(){ const n = Object.keys(S.myths).length; mCount.textContent = n ? "Проверено мифов: " + n + " из " + MYTHS.length : ""; }
+  MYTHS.forEach((m, i) => {
+    const c = el("article", {class:"myth"});
+    c.appendChild(el("p", {class:"say"}, m.s));
+    const ans = el("div", {class:"ans", id:"myth-" + i}); ans.hidden = true;
+    ans.appendChild(el("span", {class:"verdict"}, m.v));
+    m.a.forEach(t => ans.appendChild(el("p", null, t)));
+    ans.appendChild(chip(m.tc));
+    c.appendChild(ans);
+    const btn = el("button", {class:"btn ghost reveal", type:"button", "aria-expanded":"false", "aria-controls":"myth-" + i}, "Узнать ответ");
+    btn.addEventListener("click", () => { const on = ans.hidden; ans.hidden = !on; c.classList.toggle("open", on); btn.setAttribute("aria-expanded", String(on)); btn.textContent = on ? "Скрыть ответ" : "Узнать ответ"; if (on) { S.myths[i] = true; save(); updMyth(); } });
+    c.appendChild(btn); mBox.appendChild(c);
+  });
+  updMyth();
+
+  // вопросы к себе: карточки
+  const deck = document.getElementById("deck"), dotsBox = document.getElementById("dots"), cards = [], qdots = [];
+  QS.forEach((it, i) => {
+    const c = el("article", {class:"qcard", id:"qc" + i});
+    c.appendChild(el("span", {class:"big", "aria-hidden":"true"}, String(i + 1)));
+    c.appendChild(el("label", {for:"q" + i}, it.q));
+    c.appendChild(el("p", {class:"hint"}, it.h));
+    const ta = el("textarea", {id:"q" + i, rows:"3", placeholder:"Ваш ответ"}); ta.value = S.q[i] || "";
+    const sv2 = el("p", {class:"saved"}, S.q[i] ? "Сохранено в записях" : "");
+    ta.addEventListener("input", () => { if (ta.value.trim()) S.q[i] = ta.value; else delete S.q[i]; autosize(ta); sv2.textContent = ta.value.trim() ? "Сохранено в записях" : ""; qdots[i].classList.toggle("done", !!S.q[i]); save(); });
+    c.appendChild(ta); c.appendChild(sv2);
+    deck.appendChild(c); cards.push(c);
+    const d = el("button", {type:"button", "aria-label":"Вопрос " + (i + 1)}, String(i + 1)); if (S.q[i]) d.classList.add("done");
+    d.addEventListener("click", () => goQ(i)); dotsBox.appendChild(d); qdots.push(d);
+    setTimeout(() => autosize(ta), 0);
+  });
+  let curQ = 0;
+  function goQ(i){ i = Math.max(0, Math.min(QS.length - 1, i)); deck.scrollTo({left:cards[i].offsetLeft - parseFloat(getComputedStyle(deck).paddingLeft), behavior:"smooth"}); }
+  function markQ(){ let best = 0, bd = 1e9; cards.forEach((c, k) => { const d = Math.abs(c.getBoundingClientRect().left - deck.getBoundingClientRect().left - parseFloat(getComputedStyle(deck).paddingLeft)); if (d < bd) { bd = d; best = k; } }); curQ = best; qdots.forEach((d, k) => d.setAttribute("aria-current", k === best ? "true" : "false")); document.getElementById("qNext").textContent = best === QS.length - 1 ? "К записям →" : "Следующий вопрос →"; }
+  deck.addEventListener("scroll", () => requestAnimationFrame(markQ), {passive:true});
+  document.getElementById("qPrev").addEventListener("click", () => goQ(curQ - 1));
+  document.getElementById("qNext").addEventListener("click", () => { if (curQ === QS.length - 1) document.getElementById("zapisi").scrollIntoView({behavior:"smooth"}); else goQ(curQ + 1); });
+  deck.addEventListener("keydown", e => { if (e.target.tagName === "TEXTAREA") return; if (e.key === "ArrowRight") goQ(curQ + 1); if (e.key === "ArrowLeft") goQ(curQ - 1); });
+  markQ();
+
+  // пять пальцев
+  const hand = document.getElementById("hand"), fT = document.getElementById("fText"), fH = document.getElementById("fHint"), fN = document.getElementById("fNum"), fNext = document.getElementById("fNext");
+  const fing = [70, 100, 112, 100, 78].map(h => { const i = el("i"); i.style.height = h + "px"; hand.appendChild(i); return i; });
+  let fs = 0;
+  function drawF(){
+    fing.forEach((f, k) => { f.classList.toggle("done", k < fs); f.classList.toggle("now", k === fs); });
+    if (fs < FINGERS.length) { fN.textContent = "Шаг " + (fs + 1) + " из 5"; fT.textContent = FINGERS[fs][0]; fH.textContent = FINGERS[fs][1]; fNext.textContent = fs === 4 ? "Готово" : "Готово, дальше"; fNext.disabled = false; }
+    else { fN.textContent = "Готово"; fT.textContent = "Заметьте, как вы себя чувствуете сейчас"; fH.textContent = "Если тревога еще здесь, пройдите упражнение еще раз или подышите по ладони"; fNext.disabled = true; }
+  }
+  fNext.addEventListener("click", () => { if (fs < FINGERS.length) { fs++; drawF(); } });
+  document.getElementById("fReset").addEventListener("click", () => { fs = 0; drawF(); });
+  drawF();
+
+  // табличка мыслей
+  document.querySelectorAll("[data-ex]").forEach(f => {
+    const k = f.getAttribute("data-ex"); f.value = S.ex[k] || "";
+    f.addEventListener("input", () => { if (f.value.trim()) S.ex[k] = f.value; else delete S.ex[k]; autosize(f); save(); });
+    setTimeout(() => autosize(f), 0);
+  });
+
+  // неделя практики
+  const week = document.getElementById("week"), wMsg = document.getElementById("weekMsg");
+  function updW(){ const n = Object.keys(S.week).length; wMsg.textContent = !n ? "Отметьте первый день, когда сделаете упражнение" : n < 7 ? "Дней с практикой: " + n + " из 7" : "Неделя пройдена! Продолжайте: навык крепнет от повторений"; }
+  for (let d = 1; d <= 7; d++) {
+    const b = el("button", {type:"button", class:"day", "aria-pressed":S.week[d] ? "true" : "false", "aria-label":"День " + d}, String(d));
+    b.addEventListener("click", () => { if (S.week[d]) delete S.week[d]; else S.week[d] = true; b.setAttribute("aria-pressed", S.week[d] ? "true" : "false"); updW(); save(); });
+    week.appendChild(b);
+  }
+  updW();
+
+  // записи
+  function compile(){
+    let out = [];
+    const st = Object.keys(S.stars).map(Number).sort((a, b) => a - b);
+    if (st.length) { out.push("Мысли, которые откликнулись:"); st.forEach(i => out.push("• " + IDEAS[i].t)); out.push(""); }
+    const qa = []; QS.forEach((it, i) => { if (S.q[i] && S.q[i].trim()) { qa.push(it.q); qa.push(S.q[i].trim()); qa.push(""); } });
+    if (qa.length) { out.push("Вопросы к себе:"); out = out.concat(qa); }
+    const ex = []; Object.keys(EX_LABELS).forEach(k => { if (S.ex[k] && S.ex[k].trim()) ex.push(EX_LABELS[k] + ": " + S.ex[k].trim()); });
+    if (ex.length) { out.push("Табличка мыслей:"); out = out.concat(ex); out.push(""); }
+    const w = Object.keys(S.week).length; if (w) out.push("Дней с практикой: " + w + " из 7");
+    return out.join("\n").trim();
+  }
+  function renderNotes(){
+    const t = compile(), box = document.getElementById("notes");
+    if (t) { box.textContent = TITLE + "\n\n" + t; box.classList.remove("empty"); }
+    else { box.textContent = "Пока здесь пусто. Сохраните мысль или ответьте на любой вопрос, и запись появится здесь"; box.classList.add("empty"); }
+  }
+  renderNotes();
+  const status = document.getElementById("status");
+  document.getElementById("copyBtn").addEventListener("click", () => {
+    const t = compile(), fb = document.getElementById("copyFallback");
+    if (!t) { status.textContent = "Пока копировать нечего: сначала сделайте хотя бы одну запись"; return; }
+    const full = TITLE + "\n\n" + t;
+    const fallback = () => { fb.value = full; fb.hidden = false; fb.focus(); fb.select(); status.textContent = "Текст выделен ниже: скопируйте его вручную и вставьте в заметки."; };
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(full).then(() => { fb.hidden = true; status.textContent = "Записи скопированы. Вставьте их в заметки, чтобы сохранить"; }, fallback); else fallback(); } catch (e) { fallback(); }
+  });
+  const clearBtn = document.getElementById("clearBtn"); let armT = null;
+  clearBtn.addEventListener("click", () => {
+    if (!clearBtn.classList.contains("armed")) { clearBtn.classList.add("armed"); clearBtn.textContent = "Нажмите еще раз, чтобы удалить"; armT = setTimeout(() => { clearBtn.classList.remove("armed"); clearBtn.textContent = "Очистить все"; }, 5000); return; }
+    clearTimeout(armT); try { localStorage.removeItem(KEY); } catch (e) {} location.reload();
+  });
+
+  // оживление
+  document.querySelectorAll("mark,.idea").forEach(watch);
+  const rb = document.getElementById("readbar"); let ticking = false;
+  function upd(){ const h = document.documentElement, max = h.scrollHeight - window.innerHeight; rb.style.width = (max > 0 ? Math.min(100, window.scrollY / max * 100) : 0) + "%"; ticking = false; }
+  window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, {passive:true});
+  upd();
+}
+</script>
+</body>
+</html>
